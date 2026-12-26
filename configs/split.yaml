@@ -1,0 +1,7 @@
+# @package _global_
+split:
+  n_splits: 3
+  group_by: host  # host | session | composite
+  target_col: label_tactic
+  seed: 42
+  shuffle: true

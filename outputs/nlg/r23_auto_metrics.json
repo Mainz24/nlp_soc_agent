@@ -1,0 +1,75 @@
+{
+  "n": 30,
+  "schema_valid": {
+    "num": 30,
+    "den": 30,
+    "share": 1.0
+  },
+  "tactic_assert_consistent": {
+    "num": 30,
+    "den": 30,
+    "share": 1.0
+  },
+  "classifier_accuracy_on_sample": {
+    "num": 9,
+    "den": 30,
+    "share": 0.3
+  },
+  "hallucinated_entity_rate": {
+    "n_entities": 88,
+    "n_hallucinated_entities": 0,
+    "n_briefs_with_hallucination": 0,
+    "den_briefs": 30,
+    "share_briefs_with_any_hallucination": 0.0,
+    "examples": []
+  },
+  "error_transfer": {
+    "n_errors": 21,
+    "error_idxs": [
+      286546,
+      186416,
+      236528,
+      290037,
+      202136,
+      204931,
+      47218,
+      248343,
+      167048,
+      198718,
+      254427,
+      43678,
+      106419,
+      258233,
+      203204,
+      226288,
+      328928,
+      55244,
+      242388,
+      236060,
+      185019
+    ],
+    "num_confident_errors": 6,
+    "den_errors": 21,
+    "share_confident_among_errors": 0.2857142857142857,
+    "num_confident_all": 11,
+    "den_all": 30,
+    "share_confident_all": 0.36666666666666664
+  },
+  "uncertainty_spearman": {
+    "correlation": -0.06765078722871579,
+    "n_pairs": 30
+  },
+  "evidence_grounding": {
+    "num": 61,
+    "den": 61,
+    "share_evidence_substring": 1.0,
+    "mean_n_evidence": 2.033333333333333,
+    "mean_n_actions": 2.9
+  },
+  "cost": {
+    "total_tokens": 14309,
+    "n_with_tokens": 30,
+    "mean_tokens_per_brief": 476.96666666666664,
+    "model_id": "google/gemini-3.5-flash-lite"
+  }
+}

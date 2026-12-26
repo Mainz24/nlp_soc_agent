@@ -1,0 +1,132 @@
+{
+  "n_splits": 5,
+  "group_by": "host",
+  "target_col": "label_tactic",
+  "seed": 42,
+  "total_samples": 532712,
+  "total_groups": 36,
+  "folds": [
+    {
+      "fold_id": 0,
+      "n_train_samples": 342310,
+      "n_val_samples": 190402,
+      "n_train_groups": 35,
+      "n_val_groups": 1,
+      "val_class_distribution": {
+        "benign": 32677,
+        "credential-access": 11563,
+        "defense-evasion": 1914,
+        "discovery": 2412,
+        "execution": 8828,
+        "lateral-movement": 27801,
+        "persistence": 102200,
+        "privilege-escalation": 3007
+      }
+    },
+    {
+      "fold_id": 1,
+      "n_train_samples": 413095,
+      "n_val_samples": 119617,
+      "n_train_groups": 31,
+      "n_val_groups": 5,
+      "val_class_distribution": {
+        "benign": 19975,
+        "credential-access": 15,
+        "defense-evasion": 95262,
+        "discovery": 16,
+        "lateral-movement": 181,
+        "persistence": 22,
+        "privilege-escalation": 4146
+      }
+    },
+    {
+      "fold_id": 2,
+      "n_train_samples": 460356,
+      "n_val_samples": 72356,
+      "n_train_groups": 23,
+      "n_val_groups": 13,
+      "val_class_distribution": {
+        "benign": 16909,
+        "credential-access": 573,
+        "defense-evasion": 34802,
+        "discovery": 173,
+        "execution": 5410,
+        "lateral-movement": 7878,
+        "persistence": 5609,
+        "privilege-escalation": 1002
+      }
+    },
+    {
+      "fold_id": 3,
+      "n_train_samples": 450019,
+      "n_val_samples": 82693,
+      "n_train_groups": 29,
+      "n_val_groups": 7,
+      "val_class_distribution": {
+        "benign": 17658,
+        "credential-access": 6674,
+        "defense-evasion": 2200,
+        "discovery": 2276,
+        "execution": 35928,
+        "lateral-movement": 10675,
+        "persistence": 6242,
+        "privilege-escalation": 1040
+      }
+    },
+    {
+      "fold_id": 4,
+      "n_train_samples": 465068,
+      "n_val_samples": 67644,
+      "n_train_groups": 26,
+      "n_val_groups": 10,
+      "val_class_distribution": {
+        "benign": 12567,
+        "credential-access": 19679,
+        "defense-evasion": 23243,
+        "discovery": 369,
+        "execution": 856,
+        "lateral-movement": 1697,
+        "persistence": 5654,
+        "privilege-escalation": 3579
+      }
+    }
+  ],
+  "group_to_fold": {
+    "hr001.shire.com": 3,
+    "it001.shire.com": 3,
+    "file001.shire.com": 4,
+    "hfdc01.shire.com": 3,
+    "acct001.shire.com": 3,
+    "workstation6.mordor.local": 3,
+    "mordordc.mordor.local": 1,
+    "workstation5.mordor.local": 2,
+    "workstation5.theshire.local": 0,
+    "mordordc.theshire.local": 2,
+    "workstation6.theshire.local": 3,
+    "workstation5": 4,
+    "workstation7.theshire.local": 4,
+    "mxs01.azsentinel.local": 4,
+    "adfs01.blacksmith.local": 1,
+    "desktop-cqf82l6": 4,
+    "pedro01": 1,
+    "pedro-computer": 2,
+    "dc01.pandalab.com": 4,
+    "icorp-dc.internal.corp": 2,
+    "pc01.example.corp": 4,
+    "pc04.example.corp": 2,
+    "win-77ltaphiq1r.example.corp": 1,
+    "iewin7": 2,
+    "alice.insecurebank.local": 1,
+    "dc1.insecurebank.local": 4,
+    "msedgewin10": 2,
+    "laptop-ju4m3i0e": 2,
+    "win10.ecorp.com": 4,
+    "04246w-win10.threebeesco.com": 4,
+    "01566s-win16-ir.threebeesco.com": 2,
+    "desktop-piu87n6": 2,
+    "02694w-win10.threebeesco.com": 2,
+    "desktop-ntssljd": 3,
+    "desktop-tteq6pr": 2,
+    "wind10.winlab.local": 2
+  }
+}

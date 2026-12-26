@@ -1,0 +1,15 @@
+defaults:
+  - data: mordor_tactics
+  - model: secbert
+  - train: local_smoke
+  - trainer: default
+  - tracking: local_json
+  - storage: garage_s3
+  - compute: local
+  - serialization
+  - split
+  - _self_
+
+project_name: "nlp_soc_agent"
+experiment_name: "mitre_tactic_triage"
+version: "0.1.0"

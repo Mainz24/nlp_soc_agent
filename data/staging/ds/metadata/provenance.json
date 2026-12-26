@@ -1,0 +1,18 @@
+{
+  "schema_version": "events_v1",
+  "generated_at": "2026-10-14T21:11:20Z",
+  "git_commit": "7940df9",
+  "source_datasets": [
+    {
+      "name": "Mordor Project",
+      "uri": "https://github.com/OTRF/mordor"
+    },
+    {
+      "name": "EVTX-ATTACK-SAMPLES",
+      "uri": "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES"
+    }
+  ],
+  "total_events": 100,
+  "total_chunks": 1,
+  "peak_memory_mb": 0.29
+}

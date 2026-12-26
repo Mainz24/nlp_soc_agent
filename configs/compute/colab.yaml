@@ -1,0 +1,5 @@
+provider: "colab"
+accelerator: "nvidia_t4"
+max_runtime_hours: 2.0
+cpu_count: 2
+memory_gb: 12

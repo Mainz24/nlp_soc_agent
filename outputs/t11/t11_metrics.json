@@ -1,0 +1,95 @@
+{
+  "variants": {
+    "A": {
+      "n_unique_train_rows": 68424,
+      "wall_time_seconds": 11715.562194904,
+      "logreg": {
+        "pooled_macro_f1": 0.07230593460668673,
+        "per_fold_macro_f1": {
+          "0": 0.004872174692906879,
+          "1": 0.0425191213246511,
+          "2": 0.0821909472575819
+        },
+        "attack_only_7cls_macro_f1": 0.05646666121180168,
+        "accuracy": 0.08281585547162444,
+        "balanced_acc": 0.0979257049940625,
+        "bootstrap_ci": {
+          "point": 0.07230593460668673,
+          "ci_low": 0.006467453199544224,
+          "ci_high": 0.17294804416691836,
+          "n_hosts": 36,
+          "n_boot": 2000
+        }
+      },
+      "svc": {
+        "pooled_macro_f1": 0.2360853757115951,
+        "per_fold_macro_f1": {
+          "0": 0.12249463632421922,
+          "1": 0.17904473810484575,
+          "2": 0.3407536127764248
+        },
+        "attack_only_7cls_macro_f1": 0.16274395666945554,
+        "accuracy": 0.326891453543378,
+        "balanced_acc": 0.26652412943961057,
+        "bootstrap_ci": {
+          "point": 0.2360853757115951,
+          "ci_low": 0.1398115936762707,
+          "ci_high": 0.33719907523539,
+          "n_hosts": 36,
+          "n_boot": 2000
+        }
+      }
+    },
+    "B": {
+      "n_unique_train_rows": 70138,
+      "wall_time_seconds": 12704.783554818,
+      "logreg": {
+        "pooled_macro_f1": 0.13523405972065172,
+        "per_fold_macro_f1": {
+          "0": 0.0900978618439484,
+          "1": 0.017288509913709057,
+          "2": 0.1450367498715513
+        },
+        "attack_only_7cls_macro_f1": 0.10198853992454184,
+        "accuracy": 0.2036635179984682,
+        "balanced_acc": 0.14271429172584632,
+        "bootstrap_ci": {
+          "point": 0.13523405972065172,
+          "ci_low": 0.05181858298360289,
+          "ci_high": 0.19957474624602373,
+          "n_hosts": 36,
+          "n_boot": 2000
+        }
+      },
+      "svc": {
+        "pooled_macro_f1": 0.23657150758159115,
+        "per_fold_macro_f1": {
+          "0": 0.1227640687282043,
+          "1": 0.17571715887405867,
+          "2": 0.3398748512327877
+        },
+        "attack_only_7cls_macro_f1": 0.1633876795859077,
+        "accuracy": 0.32688019042184147,
+        "balanced_acc": 0.26422719528136857,
+        "bootstrap_ci": {
+          "point": 0.23657150758159115,
+          "ci_low": 0.14259215962479094,
+          "ci_high": 0.33740661001876737,
+          "n_hosts": 36,
+          "n_boot": 2000
+        }
+      }
+    }
+  },
+  "n_oof_rows": 1065424,
+  "oof_path": "/kaggle/working/outputs/t11/t11_oof_predictions.parquet",
+  "wall_time_seconds": 24894.622262594,
+  "runtime_versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1"
+  }
+}

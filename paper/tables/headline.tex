@@ -1,0 +1,40 @@
+% paper/tables/headline.tex — Сводная таблица основных результатов (verified against JSON artifacts, commit 975f7ed)
+\begin{table*}[t]
+\centering
+\caption{Сводные результаты классификации 8 тактик MITRE ATT\&CK на корпусе \texttt{tactics\_v1.parquet} ($N = 532\,712$, 36 хостов, host-grouped 3-fold \texttt{SGKF host-3}). Основная метрика — pooled OOF macro-F1; 95\% ДИ — host-cluster bootstrap ($B=2000$, 36 хостов, \texttt{seed=42}). Для \texttt{T31} и \texttt{T32} основная колонка — ансамбль 5 сидов, рядом указано \texttt{mean$\pm$std} одиночных сидов.}
+\label{tab:headline}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Модель / Режим} & \textbf{Трек (признаки)} & \textbf{Сиды} & \textbf{G0} & \textbf{Macro-F1} & \textbf{Seed mean$\pm$std} & \textbf{Host CI 95\%} & \textbf{Фолды 0 / 1 / 2} & \textbf{Attack-7} \\
+\midrule
+Oracle (A2, потолок Байеса) & in-sample majority \texttt{mtext} & det. & нет & 0.4467 & --- & --- & --- & --- \\
+Cross-fold Lookup (A2) & точное совпадение \texttt{mtext} & det. & нет & 0.1950 & --- & --- & \multicolumn{2}{c}{\emph{покрытие 0.9113}} \\
+\midrule
+\texttt{T11 A.LR} & A: TF-IDF + LogReg & 1 & нет & 0.0723 & --- & $[0.0065, 0.1729]$ & $0.0049 / 0.0425 / 0.0822$ & 0.0565 \\
+\texttt{T11 B.LR} & B: TF-IDF (+schema) + LogReg & 1 & нет & 0.1352 & --- & $[0.0518, 0.1996]$ & $0.0901 / 0.0173 / 0.1450$ & 0.1020 \\
+\texttt{T11 A.SVC} & A: TF-IDF + LinearSVC & 1 & нет & 0.2361 & --- & $[0.1398, 0.3372]$ & $0.1225 / 0.1790 / 0.3408$ & 0.1627 \\
+\texttt{T11 B.SVC} & B: TF-IDF (+schema) + LinearSVC & 1 & нет & 0.2366 & --- & $[0.1426, 0.3374]$ & $0.1228 / 0.1757 / 0.3399$ & 0.1634 \\
+\midrule
+\texttt{T17 MiniLM V2} & A: MiniLM-L6 E2E & 1 & нет & 0.2102 & --- & --- & $0.1056 / 0.1793 / 0.2959$ & --- \\
+\texttt{T18 SecBERT v6} & A: SecBERT E2E & 1 & нет & 0.2148 & --- & --- & $0.1323 / 0.1800 / 0.2806$ & 0.1551 \\
+\texttt{T19 K=1}$^\dagger$ & A: Frozen SecBERT + Agg ($K{=}1$) & 1 & нет & \emph{0.2346}$^\dagger$ & --- & --- & $0.1369 / 0.2491 / 0.2832$ & 0.1593 \\
+\midrule
+\texttt{T31 K=1} (честный базис) & A: Frozen SecBERT (768d), $K{=}1$ & 5 & да & 0.2372 & $0.2363 \pm 0.0029$ & $[0.1589, 0.3051]$ & $0.1284 / 0.2490 / 0.2964$ & 0.1629 \\
+\texttt{T31 K=7} & A: Frozen SecBERT (768d), $K{=}7$ & 5 & да & 0.2438 & $0.2453 \pm 0.0019$ & $[0.1627, 0.3095]$ & $0.1323 / 0.2490 / 0.3023$ & 0.1703 \\
+\textbf{\texttt{T31 K1xK7} (primary)} & \textbf{A: Факторизация $K{=}1 \times K{=}7$} & \textbf{5} & \textbf{да} & \textbf{0.2436} & $\mathbf{0.2450 \pm 0.0023}$ & $\mathbf{[0.1623, 0.3101]}$ & $\mathbf{0.1318 / 0.2490 / 0.3032}$ & \textbf{0.1701} \\
+\texttt{T31 K1xK15} (\emph{exploratory}) & A: Факторизация $K{=}1 \times K{=}15$ & 5 & да & 0.2524 & $0.2521 \pm 0.0029$ & $[0.1695, 0.3177]$ & $0.1364 / 0.2590 / 0.3095$ & 0.1801 \\
+\midrule
+\texttt{T32 A.K=7} (контроль G2) & A: SecBERT+MiniLM (1152d), $K{=}7$ & 5 & да & 0.2427 & $0.2408 \pm 0.0048$ & $[0.1608, 0.3100]$ & $0.1272 / 0.2493 / 0.3033$ & 0.1693 \\
+\texttt{T32 B.K=7} (\textbf{G2 FAIL}) & B: 1152d + 64d schema emb, $K{=}7$ & 5 & да & 0.2364 & $0.2357 \pm 0.0025$ & $[0.1554, 0.3031]$ & $0.1363 / 0.2361 / 0.2901$ & 0.1740 \\
+\texttt{T32 B.K1xK7} & B: 1152d + 64d schema emb, $K1{\times}K7$ & 5 & да & 0.2481 & $0.2459 \pm 0.0024$ & $[0.1663, 0.3167]$ & $0.1359 / 0.2673 / 0.3015$ & 0.1757 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{flushleft}
+\scriptsize $^\dagger$В историческом \texttt{T19} лучшая эпоха выбиралась по внешнему тестовому фолду (утечка протокола P1); строка приведена справочно и исключена из статистических сравнений. Парные разности $\Delta(\texttt{T31} - \texttt{T11 LinearSVC})$ по 36 хостам статистически незначимы ($\text{CI}_{95\%} \approx \pm 0.075$, $p \ge 0.627$).
+\end{flushleft}
+\end{table*}

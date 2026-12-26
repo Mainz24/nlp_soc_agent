@@ -1,0 +1,18 @@
+{
+  "schema_version": "tactics_v1",
+  "generated_at": "2026-12-18T06:31:12Z",
+  "git_commit": "b112ffe",
+  "source_datasets": [
+    {
+      "name": "Mordor Project",
+      "uri": "https://github.com/OTRF/mordor"
+    },
+    {
+      "name": "EVTX-ATTACK-SAMPLES",
+      "uri": "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES"
+    }
+  ],
+  "total_events": 532712,
+  "total_chunks": 1,
+  "peak_memory_mb": 876.32
+}

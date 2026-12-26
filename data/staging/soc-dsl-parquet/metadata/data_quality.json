@@ -1,0 +1,99 @@
+{
+  "total_events": 532712,
+  "total_recordings": 305,
+  "total_hosts": 36,
+  "effective_group_by": "host",
+  "num_classes": 8,
+  "class_distribution": {
+    "benign": 99786,
+    "credential-access": 38504,
+    "defense-evasion": 157421,
+    "discovery": 5246,
+    "execution": 51022,
+    "lateral-movement": 48232,
+    "persistence": 119727,
+    "privilege-escalation": 12774
+  },
+  "fold_class_distribution": {
+    "0": {
+      "benign": 32677,
+      "credential-access": 11563,
+      "defense-evasion": 1914,
+      "discovery": 2412,
+      "execution": 8828,
+      "lateral-movement": 27801,
+      "persistence": 102200,
+      "privilege-escalation": 3007
+    },
+    "1": {
+      "benign": 19975,
+      "credential-access": 15,
+      "defense-evasion": 95262,
+      "discovery": 16,
+      "lateral-movement": 181,
+      "persistence": 22,
+      "privilege-escalation": 4146
+    },
+    "2": {
+      "benign": 16909,
+      "credential-access": 573,
+      "defense-evasion": 34802,
+      "discovery": 173,
+      "execution": 5410,
+      "lateral-movement": 7878,
+      "persistence": 5609,
+      "privilege-escalation": 1002
+    },
+    "3": {
+      "benign": 17658,
+      "credential-access": 6674,
+      "defense-evasion": 2200,
+      "discovery": 2276,
+      "execution": 35928,
+      "lateral-movement": 10675,
+      "persistence": 6242,
+      "privilege-escalation": 1040
+    },
+    "4": {
+      "benign": 12567,
+      "credential-access": 19679,
+      "defense-evasion": 23243,
+      "discovery": 369,
+      "execution": 856,
+      "lateral-movement": 1697,
+      "persistence": 5654,
+      "privilege-escalation": 3579
+    }
+  },
+  "duplicate_text_count": 505108,
+  "duplicate_text_ratio": 0.948182,
+  "fold_train_test_text_overlap": {
+    "0": {
+      "unique_text_overlap_count": 0,
+      "val_rows_matching_train_text": 0,
+      "val_rows_overlap_ratio": 0.0
+    },
+    "1": {
+      "unique_text_overlap_count": 0,
+      "val_rows_matching_train_text": 0,
+      "val_rows_overlap_ratio": 0.0
+    },
+    "2": {
+      "unique_text_overlap_count": 0,
+      "val_rows_matching_train_text": 0,
+      "val_rows_overlap_ratio": 0.0
+    },
+    "3": {
+      "unique_text_overlap_count": 0,
+      "val_rows_matching_train_text": 0,
+      "val_rows_overlap_ratio": 0.0
+    },
+    "4": {
+      "unique_text_overlap_count": 0,
+      "val_rows_matching_train_text": 0,
+      "val_rows_overlap_ratio": 0.0
+    }
+  },
+  "label_conflict_count": 4251,
+  "conflicting_rows_count": 270696
+}

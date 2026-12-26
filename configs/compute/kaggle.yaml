@@ -1,0 +1,5 @@
+provider: "kaggle"
+accelerator: "nvidia_t4_dual"
+max_runtime_hours: 3.5
+cpu_count: 4
+memory_gb: 30

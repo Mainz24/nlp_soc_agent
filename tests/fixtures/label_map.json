@@ -1,0 +1,58 @@
+{
+  "T1059.001": {
+    "tactic": "T01",
+    "name": "PowerShell"
+  },
+  "T1059": {
+    "tactic": "T01",
+    "name": "Command and Scripting Interpreter"
+  },
+  "T1053.005": {
+    "tactic": "T02",
+    "name": "Scheduled Task"
+  },
+  "T1053": {
+    "tactic": "T02",
+    "name": "Scheduled Task/Job"
+  },
+  "T1543.003": {
+    "tactic": "T03",
+    "name": "Windows Service"
+  },
+  "T1078": {
+    "tactic": "T05",
+    "name": "Valid Accounts"
+  },
+  "T1003": {
+    "tactic": "T06",
+    "name": "OS Credential Dumping"
+  },
+  "T1003.001": {
+    "tactic": "T06",
+    "name": "LSASS Memory"
+  },
+  "T1082": {
+    "tactic": "T07",
+    "name": "System Information Discovery"
+  },
+  "T1016": {
+    "tactic": "T07",
+    "name": "System Network Configuration Discovery"
+  },
+  "T1049": {
+    "tactic": "T07",
+    "name": "System Network Connections Discovery"
+  },
+  "T1021.001": {
+    "tactic": "T08",
+    "name": "Remote Desktop Protocol"
+  },
+  "T1041": {
+    "tactic": "T10",
+    "name": "Exfiltration Over C2 Channel"
+  },
+  "T1486": {
+    "tactic": "T14",
+    "name": "Data Encrypted for Impact"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "events_v1_labeled",
+  "total_events": 532712,
+  "labeled_events": 532712,
+  "unlabeled_events": 0,
+  "tactic_coverage": {
+    "benign": 99786,
+    "collection": 0,
+    "command-and-control": 0,
+    "credential-access": 38504,
+    "defense-evasion": 157421,
+    "discovery": 5246,
+    "execution": 51022,
+    "exfiltration": 0,
+    "impact": 0,
+    "initial-access": 0,
+    "lateral-movement": 48232,
+    "persistence": 119727,
+    "privilege-escalation": 12774,
+    "reconnaissance": 0,
+    "resource-development": 0
+  },
+  "missing_tactics": [
+    "collection",
+    "command-and-control",
+    "exfiltration",
+    "impact",
+    "initial-access",
+    "reconnaissance",
+    "resource-development"
+  ],
+  "unknown_techniques": [
+    "T0000",
+    "benign"
+  ],
+  "unmapped_event_ids": [],
+  "coverage_percentage": 100.0,
+  "min_samples_per_tactic": 5,
+  "all_tactics_covered": false
+}

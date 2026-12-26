@@ -1,0 +1,240 @@
+{
+  "total_budget_hours": 45.0,
+  "used_hours": 29.2305,
+  "remaining_hours": 15.7695,
+  "planned_quotas": {
+    "T15_smoke": 0.5,
+    "T17_minilm": 3.0,
+    "T18_secbert": 6.0,
+    "T19_hierarchical_secbert": 9.0,
+    "reserve": 3.5
+  },
+  "runs_count": 24,
+  "entries": [
+    {
+      "task_name": "smoke-fold0",
+      "kernel_id": "mainz24/soc-agent-smoke-fold0",
+      "actual_hours": 0.1,
+      "hours_spent": 0.1,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T07:27:20.322935+00:00",
+      "fold": 0
+    },
+    {
+      "task_name": "smoke-fold0",
+      "kernel_id": "mainz24/soc-agent-smoke-fold0",
+      "actual_hours": 0.1,
+      "hours_spent": 0.1,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T07:30:32.270310+00:00",
+      "fold": 0
+    },
+    {
+      "task_name": "smoke-fold0",
+      "kernel_id": "mainz24/soc-agent-smoke-fold0",
+      "actual_hours": 0.1,
+      "hours_spent": 0.1,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T07:33:29.091917+00:00",
+      "fold": 0
+    },
+    {
+      "task_name": "smoke-fold0",
+      "kernel_id": "mainz24/soc-agent-smoke-fold0",
+      "actual_hours": 0.1,
+      "hours_spent": 0.1,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T07:37:35.262694+00:00",
+      "fold": 0
+    },
+    {
+      "task_name": "smoke-fold0",
+      "kernel_id": "mainz24/soc-agent-smoke-fold0",
+      "actual_hours": 0.1,
+      "hours_spent": 0.1,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T07:40:35.419413+00:00",
+      "fold": 0
+    },
+    {
+      "task_name": "T17_minilm",
+      "kernel_id": "mainz24/soc-agent-minilm-all-folds",
+      "actual_hours": 8.4,
+      "hours_spent": 8.4,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-18T09:37:02.703496+00:00",
+      "fold": "all"
+    },
+    {
+      "task_name": "T17_minilm",
+      "kernel_id": "mainz24/soc-agent-minilm-all-folds",
+      "actual_hours": 3.0,
+      "hours_spent": 3.0,
+      "status": "dispatched",
+      "timestamp_utc": "2026-12-20T21:36:48.894133+00:00",
+      "fold": "all"
+    },
+    {
+      "task_name": "T18_secbert",
+      "kernel_id": "mainz24/soc-agent-secbert-all-folds",
+      "actual_hours": 0.06,
+      "hours_spent": 0.06,
+      "status": "failed",
+      "timestamp_utc": "2026-12-21T17:30:25.492986+00:00",
+      "fold": "all",
+      "note": "errored: Vertex experiment id invalid (mitre_tactic_triage); fixed before retry"
+    },
+    {
+      "task_name": "T18_secbert",
+      "kernel_id": "mainz24/soc-agent-secbert-all-folds",
+      "actual_hours": 0.01,
+      "hours_spent": 0.01,
+      "status": "failed",
+      "timestamp_utc": "2026-12-21T17:51:31.634433+00:00",
+      "fold": "all",
+      "note": "errored: tactics_v1.parquet not mounted (v3); diagnosing"
+    },
+    {
+      "task_name": "T18_secbert",
+      "kernel_id": "mainz24/soc-agent-secbert-all-folds",
+      "actual_hours": 3.55,
+      "hours_spent": 3.55,
+      "status": "failed",
+      "timestamp_utc": "2026-12-21T18:00:19.057981+00:00",
+      "fold": "all",
+      "note": "errored after fold 0: HF Hub create_repo 403 (token lacks create/write); Vertex+dataset OK; folds 1-2 skipped"
+    },
+    {
+      "task_name": "T18_secbert",
+      "kernel_id": "mainz24/soc-agent-secbert-all-folds",
+      "actual_hours": 0.01,
+      "hours_spent": 0.01,
+      "status": "failed",
+      "timestamp_utc": "2026-12-22T02:08:50.519730+00:00",
+      "fold": "all",
+      "note": "errored in 40s: dataset overwritten (events-only v17, no tactics_v1.parquet)"
+    },
+    {
+      "task_name": "T18_secbert",
+      "kernel_id": "mainz24/soc-agent-secbert-all-folds",
+      "actual_hours": 6.65,
+      "hours_spent": 6.65,
+      "status": "completed",
+      "timestamp_utc": "2026-12-22T02:15:31.160832+00:00",
+      "fold": "all",
+      "note": "completed all 3 folds (fold-0 resumed from HF, fold-1 & fold-2 trained & pushed to HF); wall time 23945.5s (6.65h); pooled_macro_f1=0.21480"
+    },
+    {
+      "task_name": "T19_hierarchical_secbert",
+      "kernel_id": "mainz24/soc-agent-hierarchical-secbert-all-folds",
+      "actual_hours": 0.45,
+      "hours_spent": 0.45,
+      "status": "completed",
+      "timestamp_utc": "2026-12-22T13:18:14.818745+00:00",
+      "fold": "all",
+      "note": "totalRunTime 1619.43s (27m); K=1/5/7 done"
+    },
+    {
+      "task_name": "T23_cascade_secbert",
+      "kernel_id": "mainz24/soc-agent-cascade-secbert-all-folds",
+      "actual_hours": 0.05,
+      "hours_spent": 0.05,
+      "status": "failed",
+      "timestamp_utc": "2026-12-22T19:28:34.638900+00:00",
+      "note": "v1 attempt failed: crashed at t~61.3s loading frozen encoder Mainz24/secbert-soc-tactic@fold-0 (HF_TOKEN secret missing for kernel id 154172784); kernel log totalRunTime 68.36s; measured attempt wall ~0.05h (dispatch 19:28:34Z -> lastRunTime 19:42:27.560000 incl. queue, script dead at 61.3s). Corrected from provisional 2.0h dispatch reservation to measured wall time; status dispatched -> failed."
+    },
+    {
+      "task_name": "T23_cascade_secbert",
+      "kernel_id": "mainz24/soc-agent-hierarchical-secbert-all-folds",
+      "actual_hours": 0.29,
+      "hours_spent": 0.29,
+      "status": "completed",
+      "timestamp_utc": "2026-12-22T19:57:59.000000+00:00",
+      "fold": "all",
+      "note": "R01 option 1 (secret-attached slug reuse, kernel version 3) on NvidiaTeslaT4x2; status: mainz24/soc-agent-hierarchical-secbert-all-folds has status \"KernelWorkerStatus.COMPLETE\"; totalRunTime 1050.46s (17m30s; script total_wall 995.645s); 3 folds x (frozen SecBERT + MiniLM encode + heads); concat_head RAN (MiniLM assets mounted, legacy root /kaggle/input/soc-ensemble-assets); pooled macro_f1: cascade 0.15609 / control8 0.21519 / concat_head 0.21700; attack_only 7-cls: 0.07187 / 0.13717 / 0.13907; all below T19 K=1 0.23461 (negative delta); R03 integrity ALL PASSED."
+    },
+    {
+      "task_name": "T24_securebert2_lora_pilot",
+      "kernel_id": "mainz24/soc-agent-hierarchical-secbert-all-folds",
+      "actual_hours": 0.0399,
+      "hours_spent": 0.0399,
+      "status": "failed",
+      "timestamp_utc": "2026-12-23T12:54:14.215189+00:00",
+      "fold": 0,
+      "note": "pilot fold-0 SecureBERT2.0 LoRA (r=16, max_len=128); kernel v4 status KernelWorkerStatus.ERROR; measured wall 143.6s (0.0399h); crash in get_peft_model: ImportError torchao 0.10.0 incompatible with peft 0.21.2 (needs >=0.16.0); no OOF outputs produced; see T24_RESULTS.md"
+    },
+    {
+      "task_name": "T24_securebert2_lora_pilot",
+      "kernel_id": "mainz24/soc-agent-hierarchical-secbert-all-folds",
+      "actual_hours": 1.6069,
+      "hours_spent": 1.6069,
+      "status": "completed",
+      "timestamp_utc": "2026-12-23T13:36:41.867497+00:00",
+      "note": "pilot fold-0 SecureBERT2.0 LoRA (r=16, max_len=128); kernel v5 status mainz24/soc-agent-hierarchical-secbert-all-folds has status \"KernelWorkerStatus.COMPLETE\"; totalRunTime 5784.86s (1.6069h; script total_wall 5766.13s); queue ~31min excluded; budget_stopped_early=true (halted fold-0 epoch 3 at 6400/269763 samples; best_epoch=3 val_macro_f1 0.19512); fold-0 macro_f1 0.10320 / weighted_f1 0.11850 / acc 0.19542 / attack-only 7-cls 0.04179; best_tau 0.75 -> 0.10797; R05 OOF verification ALL PASSED (0 mismatches); negative vs T19 K=1 fold-0 0.13688 (-0.0337), T23 concat_head 0.13613, T23 control8 0.13560; v5 = v4 + torchao dependency shim (v4 crashed torchao 0.10.0 < 0.16.0); see T24_RESULTS.md",
+      "fold": 0
+    },
+    {
+      "task_name": "T21_latency_benchmark",
+      "kernel_id": "mainz24/soc-agent-t19-latency-bench",
+      "actual_hours": 0.0201,
+      "hours_spent": 0.0201,
+      "status": "failed",
+      "timestamp_utc": "2026-12-23T18:54:34.056274+00:00",
+      "note": "R21 latency benchmark kernel v1 (T19 K=1 fold-0, CPU+T4, batch 1/32) ended with kernel status: KernelWorkerStatus.ERROR; totalRunTime 72.24s (0.0201h) from kernel log timeline (no kernel-reported totalRunTime - crashed before summary stage; script ran 18:46:19Z->~18:46:32Z); crash ~18:46:25Z in resolve_hf_token: HF_TOKEN secret missing for kernel id 154442944 (same failure mode as T23 v1); sanity NOT RUN (no latency_benchmark.json/sample_preds produced - argmax>=99% and |d_max_prob|<=1e-4 unverified, not faked); no latency artifacts produced (explicit not_produced placeholders at outputs/latency/latency_benchmark.json and outputs/LATENCY_BENCHMARK.md); Kaggle kernel secrets are UI-attach only (no CLI/API), R08 forbade code edits and other-kernel slug-reuse push so no retry was possible; see outputs/kaggle/t21-latency-benchmark/T21_RUN_REPORT.md"
+    },
+    {
+      "task_name": "T21_latency_benchmark",
+      "kernel_id": "mainz24/soc-agent-t19-latency-bench",
+      "actual_hours": 0.0404,
+      "hours_spent": 0.0404,
+      "status": "completed",
+      "timestamp_utc": "2026-12-23T19:25:13.462700+00:00",
+      "note": "R21 latency benchmark kernel v2 rerun (T19 K=1 fold-0, CPU+T4, batch 1/32; v1 failed on missing HF_TOKEN, operator attached secret) kernel status: mainz24/soc-agent-t19-latency-bench has status \"KernelWorkerStatus.COMPLETE\"; totalRunTime 145.56s (0.0404h) per ledger convention = last kernel-log record time (script 19:17:59Z->19:19:24Z; queue ~6min excluded); HF_TOKEN resolved from Kaggle UserSecretsClient (length=37); dataset mainz24/soc-agent-t19-checkpoints reused (ready, 9 dirs, no overwrite); 4 configs measured: cuda b1 p50 5.530ms/178.46 req/s, cuda b32 0.454ms/2148.27 req/s, cpu b1 35.428ms/26.32 req/s, cpu b32 30.993ms/33.61 req/s (batch1 n=200 warmup 20; batch32 n=50 warmup 10) sanity vs T19 K=1 fold-0 OOF parquet: argmax match 100.0% (200/200) PASS >=99%, but max |d_max_prob| 2.084e-3 > 1e-4 gate FAIL -> blocker reported, not faked (primary sample_preds source cuda/batch=1 fp16 encoder; 8/200 rows >1e-4, median 1.13e-6; cpu list max 5.804e-4); latency artifacts real: outputs/latency/latency_benchmark.json + outputs/LATENCY_BENCHMARK.md; see outputs/kaggle/t21-latency-benchmark/T21_RUN_REPORT.md"
+    },
+    {
+      "task_name": "T31_t19_clean",
+      "kernel_id": "mainz24/soc-agent-t31-t19-clean",
+      "actual_hours": 0.0173,
+      "hours_spent": 0.0173,
+      "status": "failed",
+      "timestamp_utc": "2026-12-24T22:07:43.896431+00:00",
+      "note": "BLOCKED: HF_TOKEN secret not attached to mainz24/soc-agent-t31-t19-clean (Kaggle UserSecretsClient error: 'No user secrets exist for kernel id 154752435 and label HF_TOKEN'); kernel v1 status KernelWorkerStatus.ERROR; crashed at log t=55.26s loading frozen encoder Mainz24/secbert-soc-tactic@fold-0 -> 401 Unauthorized / RepositoryNotFound (fold-0/config.json); dataset mainz24/soc-dsl-parquet mounted OK (532,712 rows), windows K{1,3,5,7,15} built (532,712 each), device=cuda gpu_count=2; no outputs/t31 artifacts produced (t31_metrics.json / T31_RESULTS.md / run_manifest.json / OOF not written); measured wall per ledger convention = last kernel-log record 62.265s (0.0173h; queue excluded); corrected from provisional 3.5h dispatch reservation to measured wall; status dispatched -> failed; do NOT retry blindly - operator must attach HF_TOKEN Kaggle secret to this kernel in the Kaggle UI"
+    },
+    {
+      "task_name": "T31_t19_clean",
+      "kernel_id": "mainz24/soc-agent-t31-t19-clean",
+      "actual_hours": 0.0197,
+      "hours_spent": 0.0197,
+      "status": "failed",
+      "timestamp_utc": "2026-12-25T08:25:02.433195+00:00",
+      "note": "BLOCKED: HF_TOKEN secret not attached to mainz24/soc-agent-t31-t19-clean (Kaggle UserSecretsClient error t=28.41s: 'No user secrets exist for kernel id 154752435 and label HF_TOKEN'); kernel v2 status KernelWorkerStatus.ERROR; crashed at log t=63.72s loading frozen encoder Mainz24/secbert-soc-tactic@fold-0 -> 401 Unauthorized / OSError (private repo, token without permission) wrapped in RuntimeError [T31] failed to load frozen fold encoder; dataset mainz24/soc-dsl-parquet mounted OK (532,712 rows); G0 in-memory masking applied (lab_masked_rows=3946, lab_masked_share=0.007407); windows K{1,3,5,7,15} built (532,712 each); device=cuda gpu_count=2; no outputs/t31 artifacts produced (t31_metrics.json / T31_RESULTS.md / run_manifest.json / OOF not written); measured wall per ledger convention = last kernel-log record 70.846s (0.0197h; queue excluded); corrected from provisional 3.5h dispatch reservation to measured wall; status dispatched -> failed; original dispatch note: 'T19-Clean 5 seeds K{1,3,5,7,15} + factorization on T4x2'; do NOT retry blindly - operator must attach HF_TOKEN Kaggle secret to this kernel in the Kaggle UI"
+    },
+    {
+      "task_name": "T31_t19_clean",
+      "kernel_id": "mainz24/soc-agent-t31-t19-clean",
+      "actual_hours": 0.0239,
+      "hours_spent": 0.0239,
+      "status": "failed",
+      "timestamp_utc": "2026-12-25T09:14:23.697160+00:00",
+      "note": "BLOCKED: HF_TOKEN secret not attached to mainz24/soc-agent-t31-t19-clean (kernel v3; Kaggle UserSecretsClient error t=41.20s: 'No user secrets exist for kernel id 154752435 and label HF_TOKEN'); kernel v3 status KernelWorkerStatus.ERROR; crashed at log t=76.88s loading frozen encoder Mainz24/secbert-soc-tactic@fold-0 -> 401 Unauthorized / RepositoryNotFoundError (fold-0/config.json) wrapped in RuntimeError [T31] failed to load frozen fold encoder; dataset mainz24/soc-dsl-parquet mounted OK (532,712 rows); G0 in-memory masking applied (lab_masked_rows=3946, lab_masked_share=0.007407); windows K{1,3,5,7,15} built (532,712 each); device=cuda gpu_count=2; no outputs/t31 artifacts produced (t31_metrics.json / T31_RESULTS.md / run_manifest.json / OOF not written); measured wall per ledger convention = last kernel-log record 85.927s (0.0239h; queue excluded); corrected from provisional 3.5h dispatch reservation to measured wall; status dispatched -> failed; original dispatch note: 'T19-Clean 5 seeds K{1,3,5,7,15} + factorization on T4x2'; THIRD consecutive HF_TOKEN failure (v1 2026-12-24, v2 2026-12-25, v3 2026-12-25); do NOT retry blindly - operator must attach HF_TOKEN Kaggle secret to this kernel in the Kaggle UI"
+    },
+    {
+      "task_name": "T31_t19_clean",
+      "kernel_id": "mainz24/soc-agent-t31-t19-clean",
+      "actual_hours": 2.5451,
+      "hours_spent": 2.5451,
+      "status": "completed",
+      "timestamp_utc": "2026-12-25T11:32:04.929889+00:00",
+      "note": "T19-Clean 5 seeds K{1,3,5,7,15} + factorization on T4x2; kernel v4 mainz24/soc-agent-t31-t19-clean has status \"KernelWorkerStatus.COMPLETE\"; measured wall per run_manifest wall_time_seconds 9162.4s (2.5451h; kernel-log last record 9201.52s=2.556h; per-fold wall 2661.1/2786.5/3017.2s; queue excluded); run_manifest gpu_hours 5.0902 (2xT4 wall x2 GPUs; ledger convention = wall hours as in T18/T23/T24); HF_TOKEN Kaggle secret now attached (v1-v3 blocked 2026-12-24/25, operator fixed); dataset mainz24/soc-dsl-parquet 532,712 rows; seeds [42,1337,2026,7,123]; pooled macro-F1: K=1 0.2372 (honest baseline), K=3 0.2391, K=5 0.2418, K=7 0.2438, K=15 0.2406, K1xK5 0.2418, K1xK7 0.2436, K1xK15 0.2524 (best); G1 PASS on K1xK15-K1: delta=+0.0152 CI [0.0048, 0.0199] lower bound > 0 and 3/3 folds positive (K1xK7-K1 also passes: +0.0064 CI [0.0001, 0.0087], 3/3 folds; K1xK5-K1 FAILS: CI [-0.0008, 0.0061]); artifacts: outputs/t31/{t31_metrics.json, T31_RESULTS.md, run_manifest.json}, OOF 55MB in outputs/kaggle/t31-t19-clean/run_output/outputs/t31/t31_oof_probabilities.npz; original dispatch note: 'T19-Clean 5 seeds K{1,3,5,7,15} + factorization on T4x2'; corrected from provisional 3.5h dispatch reservation to measured wall; status dispatched -> completed"
+    },
+    {
+      "task_name": "T32_schema_aware",
+      "kernel_id": "mainz24/soc-agent-t32-schema-aware",
+      "actual_hours": 1.9472,
+      "hours_spent": 1.9472,
+      "status": "completed",
+      "timestamp_utc": "2026-12-25T14:15:10.162408+00:00",
+      "note": "T32 schema-aware A/B (G2 gate): kernel mainz24/soc-agent-t32-schema-aware has status \"KernelWorkerStatus.COMPLETE\"; measured wall per run_manifest wall_time_seconds 7009.75s (1.9472h; kernel-log last record 7071.79s=1.9644h; per-fold wall 1970.0/2037.9/2221.2s; queue excluded); run_manifest gpu_hours 3.8943 (2xT4 x2 GPUs; ledger convention = wall hours as in T18/T23/T24/T31); dataset mainz24/soc-dsl-parquet 532,712 rows; tracks A (SecBERT+MiniLM 1152d) vs B (+64d schema metadata emb 1216d), K{1,7} + factorization K1xK7, seeds [42,1337,2026,7,123]; pooled macro-F1 A: K=1 0.2333, K=7 0.2427, K1xK7 0.2428; B: K=1 0.2346, K=7 0.2364, K1xK7 0.2481 (best cell, attack-only 0.1757); G2 FAIL (primary variant K=7): delta B-A=-0.0063 CI [-0.0411, +0.0198] per-fold [+0.0090, -0.0133, -0.0132] (foldwise_pass=False, ci_pass=False); K=1 delta +0.0013 CI [-0.0023, +0.0086] per-fold [+0.0041, +0.0040, -0.0014]; K1xK7 delta +0.0053 CI [-0.0050, +0.0273] per-fold [+0.0087, +0.0179, -0.0028]; per prereg G2 action: E4 cancelled, E5 on Track A; artifacts: outputs/t32/{t32_metrics.json, T32_RESULTS.md, run_manifest.json, T32_RUN_REPORT.md}, OOF 51MB in outputs/kaggle/t32-schema-aware/run_output/outputs/t32/t32_oof_probabilities.npz"
+    }
+  ]
+}

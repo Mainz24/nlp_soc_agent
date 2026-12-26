@@ -1,0 +1,9 @@
+dataset_name: "mordor_tactics"
+source_format: "evtx"
+num_classes: 14
+min_rows: 2000
+raw_path: "${oc.env:DATA_RAW_PATH,\"\"}"
+processed_path: "${oc.env:DATA_PROCESSED_PATH,\"\"}"
+split_strategy: "stratified_group_kfold"
+n_splits: 3
+random_state: 42

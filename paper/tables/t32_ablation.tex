@@ -1,0 +1,41 @@
+% paper/tables/t32_ablation.tex — Результаты A/B-абляции T32 (Track A 1152-d vs Track B 1216-d, гейт G2)
+\begin{table*}[t]
+\centering
+\caption{Абляция схемных метаданных \texttt{T32} (гейт G2, 5 сидов, честный протокол \texttt{T31} с G0): сравнение Track~A (\texttt{SecBERT+MiniLM}, 1152-d) и Track~B (Track~A + 64-d эмбеддинг метаданных схемы: \texttt{event\_code}, \texttt{channel}, флаги пустых полей/IP/хешей, $\log(1{+}\Delta t)$, гистограмма EID, 1216-d). Критерий G2: $\Delta(\text{B}-\text{A}) \ge +0.01$ на каждом фолде ИЛИ нижняя граница 95\% ДИ $> 0$ на основном варианте $K=7$.}
+\label{tab:t32_ablation}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Трек.Вариант} & \textbf{Macro-F1} & \textbf{Seed mean$\pm$std} & \textbf{Host CI 95\%} & \textbf{Fold 0 / 1 / 2} & \textbf{Attack-7} & \textbf{Acc} & \textbf{Bal-Acc} \\
+\midrule
+\texttt{A.K=1} (1152-d)$^\ddagger$ & 0.2333 & $0.2324 \pm 0.0017$ & $[0.1533, 0.3045]$ & $0.1222 / 0.2482 / 0.2966$ & 0.1582 & 0.4787 & 0.2730 \\
+\texttt{A.K=7} (1152-d, primary control) & 0.2427 & $0.2408 \pm 0.0048$ & $[0.1608, 0.3100]$ & $0.1272 / 0.2493 / 0.3033$ & 0.1693 & 0.4768 & 0.2761 \\
+\texttt{A.K1xK7} (1152-d) & 0.2428 & $0.2435 \pm 0.0027$ & $[0.1608, 0.3105]$ & $0.1272 / 0.2493 / 0.3043$ & 0.1692 & 0.4779 & 0.2767 \\
+\midrule
+\texttt{B.K=1} (1216-d) & 0.2346 & $0.2331 \pm 0.0028$ & $[0.1559, 0.3055]$ & $0.1263 / 0.2521 / 0.2952$ & 0.1605 & 0.4799 & 0.2739 \\
+\texttt{B.K=7} (1216-d, primary G2) & 0.2364 & $0.2357 \pm 0.0025$ & $[0.1554, 0.3031]$ & $0.1363 / 0.2361 / 0.2901$ & 0.1740 & 0.4488 & 0.2604 \\
+\texttt{B.K1xK7} (1216-d) & 0.2481 & $0.2459 \pm 0.0024$ & $[0.1663, 0.3167]$ & $0.1359 / 0.2673 / 0.3015$ & 0.1757 & 0.4798 & 0.2810 \\
+\bottomrule
+\end{tabular}%
+}
+
+\vspace{6pt}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Пара (Track B $-$ Track A)} & \textbf{$\Delta$ Pooled} & \textbf{Host CI 95\% для $\Delta$} & \textbf{$\Delta$ по фолдам (f0 / f1 / f2)} & \textbf{Foldwise $\ge +0.01$} & \textbf{Вердикт G2} \\
+\midrule
+$K=1$ & $+0.0013$ & $[-0.0023, +0.0086]$ & $+0.0041 / +0.0040 / -0.0014$ & нет & FAIL \\
+\textbf{$K=7$ (основной вариант G2)} & $\mathbf{-0.0063}$ & $\mathbf{[-0.0411, +0.0198]}$ & $\mathbf{+0.0090 / -0.0133 / -0.0132}$ & \textbf{нет} & \textbf{FAIL (E4 отменён)} \\
+\texttt{K1xK7} & $+0.0053$ & $[-0.0050, +0.0273]$ & $+0.0087 / +0.0179 / -0.0028$ & нет & FAIL \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{flushleft}
+\scriptsize $^\ddagger$Примечание M8: различие между \texttt{T32 A.K=1} ($0.2333$, seed mean $0.2324\pm 0.0017$) и \texttt{T31 K=1} ($0.2372$, seed mean $0.2363\pm 0.0029$) вызвано конкатенацией неадаптированного \texttt{MiniLM} (1152-d против 768-d SecBERT-only, сдвиг $-0.0039 \approx 2.6\text{ SE}$ по 5 сидам), а не нестабильностью повторного запуска.
+\end{flushleft}
+\end{table*}

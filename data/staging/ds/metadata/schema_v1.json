@@ -1,0 +1,66 @@
+{
+  "schema_version": "events_v1",
+  "description": "Normalized Windows & Linux Sysmon telemetry schema for MITRE ATT&CK triage",
+  "columns": {
+    "event_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Deterministic UUID v5 generated from (host, image, cmdline, ts)"
+    },
+    "ts": {
+      "type": "datetime64[ns]",
+      "nullable": false,
+      "description": "Normalized timestamp in UTC"
+    },
+    "host": {
+      "type": "string",
+      "nullable": false,
+      "description": "Lowercase normalized hostname with forward slashes"
+    },
+    "image": {
+      "type": "string",
+      "nullable": false,
+      "description": "Lowercase normalized process executable image path"
+    },
+    "cmdline": {
+      "type": "string",
+      "nullable": false,
+      "description": "Full command line invocation string"
+    },
+    "parent_image": {
+      "type": "string",
+      "nullable": false,
+      "description": "Lowercase normalized parent process image path"
+    },
+    "hashes": {
+      "type": "dict[str, str]",
+      "nullable": true,
+      "description": "Key-value dictionary of cryptographic image hashes (md5, sha256)"
+    },
+    "src_ip": {
+      "type": "string",
+      "nullable": true,
+      "description": "Source IP address for network-related telemetry"
+    },
+    "dst_ip": {
+      "type": "string",
+      "nullable": true,
+      "description": "Destination IP address for network-related telemetry"
+    },
+    "session_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Composite grouping key for Stratified Group K-Fold cross-validation"
+    },
+    "label_tactic": {
+      "type": "string",
+      "nullable": true,
+      "description": "MITRE ATT&CK Tactic identifier (e.g. T01..T14 or TA0001..TA0040)"
+    },
+    "label_technique": {
+      "type": "string",
+      "nullable": true,
+      "description": "MITRE ATT&CK Technique identifier (e.g. T1059.001)"
+    }
+  }
+}

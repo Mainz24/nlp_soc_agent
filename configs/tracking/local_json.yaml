@@ -1,0 +1,4 @@
+backend: "local_json"
+output_dir: "${oc.env:OUTPUT_DIR,outputs/local_tracking}"
+experiment_name: "${experiment_name}"
+log_csv: true

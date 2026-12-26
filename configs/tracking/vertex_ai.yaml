@@ -1,0 +1,6 @@
+backend: "vertex_ai"
+project_id: "${oc.env:GCP_PROJECT_ID,nlp-soc-agent-prod}"
+location: "${oc.env:GCP_LOCATION,us-central1}"
+experiment_name: "${experiment_name}"
+credentials_env_var: "GCP_SA_KEY_JSON"
+auto_log_checkpoints: true

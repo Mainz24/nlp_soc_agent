@@ -1,0 +1,4 @@
+backend: "garage_s3"
+endpoint_url: "${oc.env:GARAGE_S3_ENDPOINT,\"\"}"
+bucket_name: "${oc.env:GARAGE_S3_BUCKET,\"\"}"
+prefix: "${oc.env:GARAGE_S3_PREFIX,\"\"}"

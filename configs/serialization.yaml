@@ -1,0 +1,5 @@
+# @package _global_
+serialization:
+  max_tokens: 512
+  default_window_size: 5
+  supported_window_sizes: [5, 6, 7]

@@ -1,0 +1,7 @@
+architecture: "tfidf_ridge"
+num_classes: 14
+ngram_range:
+  - 1
+  - 4
+max_features: 10000
+alpha: 1.0

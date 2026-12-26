@@ -1,0 +1,5 @@
+provider: "local"
+accelerator: "cpu"
+max_runtime_hours: 0.2
+cpu_count: 2
+memory_gb: 2

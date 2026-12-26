@@ -1,0 +1,24 @@
+% paper/tables/audit_summary.tex — Сводка аудита данных A1–A8 (outputs/audit/data_audit_a1_a8.json)
+\begin{table*}[t]
+\centering
+\caption{Результаты аудита качества и информационного потолка корпуса \texttt{tactics\_v1.parquet} (\texttt{A1--A8}, $N = 532\,712$ событий, 36 хостов, 8 классов тактик MITRE ATT\&CK).}
+\label{tab:audit_summary}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llp{5.8cm}p{5.4cm}}
+\toprule
+\textbf{Код} & \textbf{Аспект аудита} & \textbf{Верифицированные показатели} & \textbf{Следствие для бенчмарка и протокола} \\
+\midrule
+\textbf{A1} & Пустые поля телеметрии & \texttt{cmdline} пуст в \textbf{99.22\%} строк; \texttt{image} пуст в \textbf{44.17\%}; все три поля пусты в \textbf{44.17\%} (Sysmon EID~10: $232\,320$ строк, 100\% пустых) & Почти полное отсутствие аргументов командной строки; лексический сигнал сосредоточен в путях образов и реестра \\
+\textbf{A2} & Коллизии \texttt{mtext} и потолок Байеса & $20\,713$ уникальных \texttt{mtext}; \textbf{90.22\%} строк в мультиклассовых корзинах (топ-2 корзины — \textbf{63.43\%}); $H(Y\mid\text{mtext}) = 1.4588$ бит; in-sample оракул \textbf{0.4467} (acc 0.6151); cross-fold lookup \textbf{0.1950} при покрытии \textbf{0.9113} & Неустранимая неоднозначность одиночного события ограничивает сверху любой классификатор без контекста уровнем macro-F1 $= 0.4467$ \\
+\textbf{A3} & Онтология MITRE ATT\&CK & 57 техник, 15 мульти-тактических; \textbf{27.05\%} строк относятся к конфликтным техникам (\texttt{T1021.003}: 9.73\%, \texttt{T1053.005}: 6.85\%, \texttt{T1047}: 3.00\%) & Однометочная проекция техник в тактики порождает структурное перекрытие между \texttt{execution}, \texttt{lateral-movement} и \texttt{persistence} \\
+\textbf{A4} & Фоновый шум внутри записей атак & 301 запись атак (в среднем 1.43 тактики, медиана 1.0); \textbf{26.01\%} строк в записях атак совпадают с топ-50 \texttt{mtext} класса \texttt{benign} & Слабая разметка на уровне сценария приписывает штатную активность ОС к тактике атаки \\
+\textbf{A5} & Концентрация хостов и сдвиг приоров & Топ-1 хост (\texttt{workstation5.theshire.local}, $190\,402$ строк) — \textbf{35.74\%}; топ-3 хоста — \textbf{72.01\%}; отношение max/min приора между хостами до \textbf{525.0$\times$} (\texttt{benign}) & Резкий сдвиг распределений на новых хостах; обосновывает отказ от весов классов и применение $w_i \propto N_{\text{host}}^{-0.5}$ \\
+\textbf{A6} & Доля «слепого» DSL по классам & В целом \textbf{44.17\%} (\texttt{benign}: 0.00\%, \texttt{defense-evasion}: 78.46\%, \texttt{discovery}: 72.72\%, \texttt{credential-access}: 65.15\%) & Пустые шаблоны неравномерно распределены по тактикам и коррелируют с типами Sysmon-событий \\
+\textbf{A7} & Сплит \texttt{SGKF host-3} & 3 фолда по 12 хостов: \textbf{$194\,606$ / $188\,464$ / $149\,642$} строк (max/min приор внутри фолдов: $42.4\times / 186.0\times / 21.9\times$) & Строгая изоляция хостов (0/36 пересечений против утечки 20/36 хостов и 94.12\% val-строк при \texttt{recording\_id}-сплите) \\
+\textbf{A8} & Остаточные маркеры стендов & \textbf{0.7407\%} строк ($3\,946$ событий; в \texttt{defense-evasion} — 2.50\%; подстроки \texttt{pedro}: $3\,963$, \texttt{workstation6}: 16) & \textbf{Сработал гейт G0} ($>0.5\%$): в \texttt{T31} и \texttt{T32} включено дополнительное маскирование \texttt{mask\_lab\_markers} в RAM \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

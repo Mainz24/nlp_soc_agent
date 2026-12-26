@@ -1,0 +1,44 @@
+{
+  "aggregator": {
+    "d_model": 256,
+    "dropout": 0.15,
+    "ff_dim": 512,
+    "n_heads": 4,
+    "n_layers": 2
+  },
+  "batch_size": 512,
+  "ema_decay": 0.99,
+  "encoder_max_length": 128,
+  "epochs": 8,
+  "factorization": "K1xK7",
+  "gpu_hours": 3.894308041940555,
+  "k_grid": [
+    1,
+    7
+  ],
+  "kernel_id": "mainz24/soc-agent-t32-schema-aware",
+  "lr": 0.001,
+  "minilm_repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "per_fold_wall_seconds": {
+    "0": 1970.0413930480004,
+    "1": 2037.8863022090004,
+    "2": 2221.205926912
+  },
+  "secbert_repo_id": "Mainz24/secbert-soc-tactic",
+  "seeds": [
+    42,
+    1337,
+    2026,
+    7,
+    123
+  ],
+  "track_a_dim": 1152,
+  "track_b_dim": 1216,
+  "tracks": [
+    "A",
+    "B"
+  ],
+  "val_every": 5,
+  "wall_time_seconds": 7009.7544754929995,
+  "weight_decay": 0.01
+}

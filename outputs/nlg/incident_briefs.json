@@ -1,0 +1,938 @@
+{
+  "schema_version": "r22.v1",
+  "model_id": "google/gemini-3.5-flash-lite",
+  "auth_source": "subprocess",
+  "n_samples": 30,
+  "n_valid": 30,
+  "wall_time_seconds": 35.316,
+  "records": [
+    {
+      "idx": 248781,
+      "predicted_tactic": "execution",
+      "predicted_label": 0,
+      "prob": 0.32756489515304565,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/cmd.exe cmdline= parent= [hashes=imphash:5AE9A136FAFA10321F3D48251BF4F6A1,md5:F0DA14E390F0CCB58EAAD34D9B309E4B,sha1:53F8B431D10FDB2C001D58120280A417B01073BE,sha256:7EE229626B22799FAA28CD7C22D4FF2AD0603C17E5F5EE9086FA7CF6483331FB] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Execution of the command prompt binary (cmd.exe) was detected on workstation5.theshire.local. This activity warrants investigation to determine if it represents unauthorized command execution.",
+        "tactic": "execution",
+        "evidence": [
+          "image=c:/windows/system32/cmd.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Review the process tree to identify the parent process that spawned cmd.exe.",
+          "Check the user session and authentication logs for suspicious activity.",
+          "Isolate the workstation if malicious activity is confirmed."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 437,
+        "completion_tokens": 121,
+        "total_tokens": 558
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-09 21:34:59.081000"
+    },
+    {
+      "idx": 286546,
+      "predicted_tactic": "execution",
+      "predicted_label": 0,
+      "prob": 0.8091126084327698,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/systemapps/microsoft.windows.startmenuexperiencehost_cw5n1h2txyewy/startmenuexperiencehost.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Execution activity detected on workstation5.theshire.local involving StartMenuExperienceHost.exe.",
+        "tactic": "execution",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/systemapps/microsoft.windows.startmenuexperiencehost_cw5n1h2txyewy/startmenuexperiencehost.exe"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and session context.",
+          "Verify the integrity of the StartMenuExperienceHost binary.",
+          "Check for any anomalous child processes spawned by the execution."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 295,
+        "completion_tokens": 128,
+        "total_tokens": 423
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-09 22:32:11.620000"
+    },
+    {
+      "idx": 186416,
+      "predicted_tactic": "execution",
+      "predicted_label": 0,
+      "prob": 0.5360708832740784,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/svchost.exe cmdline= parent= [hashes=imphash:5AE9A136FAFA10321F3D48251BF4F6A1,md5:F0DA14E390F0CCB58EAAD34D9B309E4B,sha1:53F8B431D10FDB2C001D58120280A417B01073BE,sha256:7EE229626B22799FAA28CD7C22D4FF2AD0603C17E5F5EE9086FA7CF6483331FB] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "An execution event was detected on workstation5.theshire.local involving svchost.exe. The process execution displays suspicious parameters or context requiring investigation.",
+        "tactic": "execution",
+        "evidence": [
+          "image=c:/windows/system32/svchost.exe",
+          "hashes=imphash:5AE9A136FAFA10321F3D48251BF4F6A1"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network immediately.",
+          "Inspect the parent process and full command line for anomalous behavior.",
+          "Verify the integrity and digital signature of the executed svchost.exe binary."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 439,
+        "completion_tokens": 177,
+        "total_tokens": 616
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 21:58:54.054000"
+    },
+    {
+      "idx": 325313,
+      "predicted_tactic": "execution",
+      "predicted_label": 0,
+      "prob": 0.997575044631958,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/programdata/sharpview.exe cmdline= parent= [hashes=imphash:169EC277C8848700EB6754B7E1EDFFE6,md5:28D2A51C29BE3CF712562179EEA91355,sha1:61EEE26CE7FB24474937385B23FF70CABB3FBECD,sha256:88A5C9D4C94B0BFCBF9AA74E208FF31BB375760E172F11E04B9989190C01C32A] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Host workstation5.theshire.local executed the SharpView enumeration tool from the ProgramData directory.",
+        "tactic": "execution",
+        "evidence": [
+          "image=c:/programdata/sharpview.exe",
+          "cmdline="
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network",
+          "Analyze the execution chain and parent process",
+          "Scan for other occurrences of sharpview.exe"
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 432,
+        "completion_tokens": 91,
+        "total_tokens": 523
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-29 08:23:21.457000"
+    },
+    {
+      "idx": 40543,
+      "predicted_tactic": "persistence",
+      "predicted_label": 1,
+      "prob": 0.7000874280929565,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/lsass.exe cmdline= parent= [src=172.18.39.5 dst=172.18.38.5] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Host workstation5.theshire.local executed a suspicious command involving lsass.exe, indicating potential persistence or credential access activity.",
+        "tactic": "persistence",
+        "evidence": [
+          "image=c:/windows/system32/lsass.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network.",
+          "Analyze the parent process and session logs for unauthorized activity.",
+          "Check for unauthorized modifications to the registry and scheduled tasks."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 296,
+        "completion_tokens": 112,
+        "total_tokens": 408
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 07:09:21.147000"
+    },
+    {
+      "idx": 43401,
+      "predicted_tactic": "persistence",
+      "predicted_label": 1,
+      "prob": 0.5063026547431946,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/netsh.exe cmdline= parent= [hashes=imphash:BDB3E400A78EE2D42C647E85CD2D827B,md5:1941B45E616DC9FFBE9BD4301B33A6CC,sha1:9FB158D59F67335904E43CB3F33D339014B7B469,sha256:C48FAA32981B64F3DAA83587529BE6FF1A044F5706AAF6C6B548D19931A86B68] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Host workstation5.theshire.local executed netsh.exe, which can be utilized by adversaries for persistence or network manipulation.",
+        "tactic": "persistence",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/system32/netsh.exe"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network.",
+          "Inspect netsh commands executed for persistence artifacts.",
+          "Review parent process and user context."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 441,
+        "completion_tokens": 106,
+        "total_tokens": 547
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 07:09:31.956000"
+    },
+    {
+      "idx": 190897,
+      "predicted_tactic": "persistence",
+      "predicted_label": 1,
+      "prob": 0.9805619716644287,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/microsoft.net/framework/v4.0.30319/mscorsvw.exe cmdline= parent= [hashes=imphash:3ED72A4DA5CA7E9E3E90542037143A8A,md5:94F64B231B6E7D54041BE2B68CCA4CD6,sha1:8C54841918EBDF0D184781F49273BB667CC80E93,sha256:02E0EE58AB0348AF7062C2C8DDC4E8130DFC7FA71CE8CEB7C73C40A9437E0C4B] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A security event on workstation5.theshire.local detected suspicious execution involving mscorsvw.exe, indicating potential persistence mechanism abuse.",
+        "tactic": "persistence",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "mscorsvw.exe",
+          "sha256:02E0EE58AB0348AF7062C2C8DDC4E8130DFC7FA71CE8CEB7C73C40A9437E0C4B"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network immediately.",
+          "Inspect process execution tree and parent-child relationships.",
+          "Analyze the file hashes for known malicious indicators."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 453,
+        "completion_tokens": 166,
+        "total_tokens": 619
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 21:59:07.830000"
+    },
+    {
+      "idx": 236528,
+      "predicted_tactic": "persistence",
+      "predicted_label": 1,
+      "prob": 0.9921329021453857,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/program files (x86)/microsoft office/root/office16/sdxhelper.exe cmdline= parent= [hashes=imphash:BC970F64103932EEB904449362F6025B,md5:4F66B719C3DCEB50A4A568FA93CD2DC3,sha1:063B1D39B4B73ECF0011D1A53735500C718B6485,sha256:C4D6D1B372BBB3A3B668B8B953FBE0C64FF677232F2BE9A9EAA4E3709F4AD6F3] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Office helper executable sdxhelper.exe was executed on workstation5.theshire.local. This activity may be associated with persistence mechanisms leveraging Microsoft Office applications.",
+        "tactic": "persistence",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/program files (x86)/microsoft office/root/office16/sdxhelper.exe",
+          "md5:4F66B719C3DCEB50A4A568FA93CD2DC3"
+        ],
+        "recommended_actions": [
+          "Investigate parent process and command line arguments for anomalies.",
+          "Check workstation5.theshire.local for unauthorized scheduled tasks or registry modifications.",
+          "Verify the file integrity and digital signature of sdxhelper.exe."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 454,
+        "completion_tokens": 195,
+        "total_tokens": 649
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-22 07:46:27.632000"
+    },
+    {
+      "idx": 290037,
+      "predicted_tactic": "privilege-escalation",
+      "predicted_label": 2,
+      "prob": 0.5730523467063904,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/notepad.exe cmdline= parent= [hashes=imphash:3D220C003DA1E15C37001BB1F7A56B57,md5:F9C7E5F1581D5EB9DF4A2C0A072814FB,sha1:E9843F323CECAD422CE026118DAFC59FCD1D4286,sha256:F94E445BC7EEC49A338DE3B6090BC032059C94936C18689A8760A6D94D3220B6] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Process execution detected for notepad.exe on workstation5.theshire.local with associated hashes.",
+        "tactic": "privilege-escalation",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/system32/notepad.exe"
+        ],
+        "recommended_actions": [
+          "Verify the integrity of the notepad.exe binary.",
+          "Check user session activity on workstation5.theshire.local.",
+          "Review parent process context for anomalous behavior."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 443,
+        "completion_tokens": 132,
+        "total_tokens": 575
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-12 22:34:38.973000"
+    },
+    {
+      "idx": 202136,
+      "predicted_tactic": "privilege-escalation",
+      "predicted_label": 2,
+      "prob": 0.8662052750587463,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/wevtutil.exe cmdline= parent= [hashes=imphash:7F555C87AEA488E97B6067A0419ED3B4,md5:D327A488FF346D2A2ACC7D018F80A615,sha1:3C9938AFD7E9E2427750B0BBF21D3905502C2416,sha256:F60BA64AF20B44D13275955ECA2949C471F2C812CD3908AF63B145DEAEB4E4F3] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "The built-in Windows event utility wevtutil.exe was executed on workstation5.theshire.local, which is frequently used by attackers to clear event logs and disrupt forensic investigations.",
+        "tactic": "privilege-escalation",
+        "evidence": [
+          "image=c:/windows/system32/wevtutil.exe"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and user context for unauthorized activity",
+          "Check Windows Event Logs to see if logs were cleared or modified",
+          "Isolate workstation5.theshire.local from the network if malicious intent is confirmed"
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 446,
+        "completion_tokens": 151,
+        "total_tokens": 597
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 22:01:04.750000"
+    },
+    {
+      "idx": 204931,
+      "predicted_tactic": "privilege-escalation",
+      "predicted_label": 2,
+      "prob": 0.7642483115196228,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/conhost.exe cmdline=\\??\\C:\\windows\\system32\\conhost.exe 0xffffffff -ForceV1 parent=c:/windowsazure/guestagent_2.7.41491.993_2020-09-17_150914/guestagent/bfetoolwin8.exe session=workstation5.theshire.local_session_0",
+      "brief": {
+        "summary": "A conhost.exe process was spawned by the Azure Guest Agent with specific command line arguments, potentially indicating a privilege escalation or execution attempt on workstation5.theshire.local.",
+        "tactic": "privilege-escalation",
+        "evidence": [
+          "image=c:/windows/system32/conhost.exe",
+          "cmdline=\\??\\C:\\windows\\system32\\conhost.exe 0xffffffff -ForceV1",
+          "parent=c:/windowsazure/guestagent_2.7.41491.993_2020-09-17_150914/guestagent/bfetoolwin8.exe"
+        ],
+        "recommended_actions": [
+          "Investigate the Azure Guest Agent activity and parent process bfetoolwin8.exe on workstation5.theshire.local.",
+          "Check for unauthorized child processes spawned by conhost.exe.",
+          "Review system logs for related privilege escalation indicators."
+        ]
+      },
+      "valid": true,
+      "attempts": 2,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 380,
+        "completion_tokens": 208,
+        "total_tokens": 588
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 22:01:18.848000"
+    },
+    {
+      "idx": 47218,
+      "predicted_tactic": "privilege-escalation",
+      "predicted_label": 2,
+      "prob": 0.8675719499588013,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/cmd.exe cmdline=\"C:\\Windows\\System32\\cmd.exe\" /c wevtutil epl \"Microsoft-Windows-Windows Firewall With Advanced Security/ConnectionSecurity\" config\\WindowsFirewallConsecLog.evtx parent=c:/windows/system32/cscript.exe session=workstation5.theshire.local_session_0",
+      "brief": {
+        "summary": "A process execution event shows cmd.exe invoked via cscript.exe to export Windows Firewall logs using wevtutil. This activity indicates potential defense evasion or reconnaissance.",
+        "tactic": "privilege-escalation",
+        "evidence": [
+          "image=c:/windows/system32/cmd.exe",
+          "wevtutil epl \"Microsoft-Windows-Windows Firewall With Advanced Security/ConnectionSecurity\"",
+          "parent=c:/windows/system32/cscript.exe"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network.",
+          "Analyze the execution chain originating from cscript.exe.",
+          "Review user account activity and permissions on the host."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 326,
+        "completion_tokens": 145,
+        "total_tokens": 471
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 07:09:39.554000"
+    },
+    {
+      "idx": 1051,
+      "predicted_tactic": "defense-evasion",
+      "predicted_label": 3,
+      "prob": 0.6852302551269531,
+      "text": "[<TS>] host=it001.shire.com image= cmdline= parent= session=it001.shire.com_session_0",
+      "brief": {
+        "summary": "An event log from host it001.shire.com shows suspicious process execution activity without a command-line argument, indicating potential defense evasion.",
+        "tactic": "defense-evasion",
+        "evidence": [
+          "host=it001.shire.com",
+          "session=it001.shire.com_session_0"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and active session on it001.shire.com",
+          "Check for hidden or obfuscated command-line executions",
+          "Isolate the host if further malicious activity is detected"
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 260,
+        "completion_tokens": 123,
+        "total_tokens": 383
+      },
+      "error": null,
+      "host": "it001.shire.com",
+      "ts": "2019-12-25 04:53:47.901000"
+    },
+    {
+      "idx": 248343,
+      "predicted_tactic": "defense-evasion",
+      "predicted_label": 3,
+      "prob": 0.6852302551269531,
+      "text": "[<TS>] host=workstation5.theshire.local image= cmdline= parent= session=workstation5.theshire.local_session_0",
+      "brief": {
+        "summary": "A security event was logged on workstation5.theshire.local involving process execution without an image or command line specified, potentially indicating defense evasion activity.",
+        "tactic": "defense-evasion",
+        "evidence": [
+          "workstation5.theshire.local",
+          "session=workstation5.theshire.local_session_0"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and associated session for malicious activity.",
+          "Review system logs for process creation anomalies and missing parameters.",
+          "Isolate the workstation if unauthorized activity is confirmed."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 260,
+        "completion_tokens": 115,
+        "total_tokens": 375
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-22 18:54:15.764000"
+    },
+    {
+      "idx": 167048,
+      "predicted_tactic": "defense-evasion",
+      "predicted_label": 3,
+      "prob": 0.6852302551269531,
+      "text": "[<TS>] host=workstation5.theshire.local image= cmdline= parent= session=workstation5.theshire.local_session_0",
+      "brief": {
+        "summary": "A security event was logged on host workstation5.theshire.local involving an empty command line and image parameter, indicating potential defense evasion activity.",
+        "tactic": "defense-evasion",
+        "evidence": [
+          "workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and session logs on workstation5.theshire.local.",
+          "Check for unauthorized process execution or evasion techniques.",
+          "Isolate the host if malicious activity is confirmed."
+        ]
+      },
+      "valid": true,
+      "attempts": 2,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 296,
+        "completion_tokens": 101,
+        "total_tokens": 397
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-20 06:57:54.944000"
+    },
+    {
+      "idx": 198718,
+      "predicted_tactic": "defense-evasion",
+      "predicted_label": 3,
+      "prob": 0.997791051864624,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/wevtutil.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "An administrative utility, wevtutil.exe, was executed on workstation5.theshire.local to potentially clear event logs and evade detection.",
+        "tactic": "defense-evasion",
+        "evidence": [
+          "image=c:/windows/system32/wevtutil.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process to determine how wevtutil.exe was launched.",
+          "Check Windows Event Logs for recent log clearing activity.",
+          "Isolate workstation5.theshire.local if unauthorized administrative activity is confirmed."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 272,
+        "completion_tokens": 126,
+        "total_tokens": 398
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 22:00:55.355000"
+    },
+    {
+      "idx": 254427,
+      "predicted_tactic": "credential-access",
+      "predicted_label": 4,
+      "prob": 0.7833979725837708,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/systemapps/microsoft.microsoftedge_8wekyb3d8bbwe/microsoftedge.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Execution of MicrosoftEdge from a systemapps directory was observed on workstation5.theshire.local.",
+        "tactic": "credential-access",
+        "evidence": [
+          "image=c:/windows/systemapps/microsoft.microsoftedge_8wekyb3d8bbwe/microsoftedge.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Isolate the workstation from the network.",
+          "Analyze the Edge process execution for anomalous behavior.",
+          "Review endpoint logs for credential dumping activity."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 284,
+        "completion_tokens": 112,
+        "total_tokens": 396
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-09 22:30:02.045000"
+    },
+    {
+      "idx": 43678,
+      "predicted_tactic": "credential-access",
+      "predicted_label": 4,
+      "prob": 0.48747536540031433,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/lsass.exe cmdline= parent= [hashes=imphash:E930F9C2D95D72FA36E853FC2127B4BA,md5:99F8BA14280A9A471D26F6720AEE6E24,sha1:82EBDFF7EEC28D84068F44CCE52E4CF9CA8691EB,sha256:37691CA15748B7F72BB23573298B1DC9EAB7076D102ECC5F05068CB7FCD1E023] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A potential credential access attempt was detected involving the Local Security Authority Subsystem Service (lsass.exe) on workstation5.theshire.local.",
+        "tactic": "credential-access",
+        "evidence": [
+          "c:/windows/system32/lsass.exe",
+          "workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network immediately.",
+          "Review process execution history to identify the parent process.",
+          "Check for unauthorized memory dump tools or credential harvesting activity."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 438,
+        "completion_tokens": 114,
+        "total_tokens": 552
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 07:09:32.691000"
+    },
+    {
+      "idx": 106419,
+      "predicted_tactic": "credential-access",
+      "predicted_label": 4,
+      "prob": 0.45415398478507996,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/sppsvc.exe cmdline= parent= [hashes=imphash:8899216954AA228EAA7E8EEDC31DBC03,md5:EDF981437C0FD1B9DBF9EA42CE97CE60,sha1:4985EC8C3309DB6CCCCFD4D18423A84E37BEC172,sha256:42164F81BC8FC2D0A6B71DAA492BE6A6D4785821AA4FDCA27B9273721EDB23D9] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Suspicious execution of sppsvc.exe on workstation5.theshire.local.",
+        "tactic": "credential-access",
+        "evidence": [
+          "image=c:/windows/system32/sppsvc.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Isolate workstation5.theshire.local from the network.",
+          "Analyze the file hashes for known malware indicators.",
+          "Review parent-child process execution chains."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 434,
+        "completion_tokens": 101,
+        "total_tokens": 535
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 20:46:59.656000"
+    },
+    {
+      "idx": 258233,
+      "predicted_tactic": "credential-access",
+      "predicted_label": 4,
+      "prob": 0.5388767719268799,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/microsoftedgecp.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A security event was logged on workstation5.theshire.local involving the Microsoft Edge content process execution. Although the tactic is categorized as credential-access, further investigation is required to determine potential abuse.",
+        "tactic": "credential-access",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/system32/microsoftedgecp.exe"
+        ],
+        "recommended_actions": [
+          "Review process command-line arguments and parent process context for anomalous behavior.",
+          "Inspect host workstation5.theshire.local for any unexpected credential dumping activities.",
+          "Verify integrity of the Microsoft Edge binary on the affected endpoint."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 271,
+        "completion_tokens": 164,
+        "total_tokens": 435
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-10-09 22:30:12.297000"
+    },
+    {
+      "idx": 203204,
+      "predicted_tactic": "discovery",
+      "predicted_label": 5,
+      "prob": 0.40173691511154175,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windowsazure/guestagent_2.7.41491.993_2020-09-17_150914/guestagent/windowsazureguestagent.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A Windows Azure Guest Agent process executed on workstation5.theshire.local. This activity requires review to ensure no unauthorized system discovery occurred.",
+        "tactic": "discovery",
+        "evidence": [
+          "windowsazureguestagent.exe"
+        ],
+        "recommended_actions": [
+          "Verify the legitimacy of the Windows Azure Guest Agent execution.",
+          "Check for any follow-on discovery commands or suspicious child processes.",
+          "Review host logs for unauthorized access or anomalous user queries."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 305,
+        "completion_tokens": 94,
+        "total_tokens": 399
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 22:01:10.999000"
+    },
+    {
+      "idx": 220768,
+      "predicted_tactic": "discovery",
+      "predicted_label": 5,
+      "prob": 0.5862644910812378,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/net1.exe cmdline=C:\\windows\\system32\\net1 localgroup Administrators parent=c:/windows/system32/net.exe [hashes=imphash:D115CDECBD7EB553182EAD3D45F5816C,md5:3315CF38117D3CCBAC0B40EECC633FBB,sha1:F926F9421606D1AAADAF798DB2B3A0BD3009A2C3,sha256:195A557E92A631E29ECF789C360A99C0F5D2D1BECEA33153CCA60E63D04CEE01] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Execution of net1.exe to query the local Administrators group was detected on workstation5.theshire.local, indicating potential reconnaissance activity.",
+        "tactic": "discovery",
+        "evidence": [
+          "cmdline=C:\\windows\\system32\\net1 localgroup Administrators",
+          "image=c:/windows/system32/net1.exe",
+          "parent=c:/windows/system32/net.exe"
+        ],
+        "recommended_actions": [
+          "Identify the user account associated with the session.",
+          "Review recent endpoint activity for additional discovery or privilege escalation attempts.",
+          "Check for any unauthorized modifications to the Administrators group."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 458,
+        "completion_tokens": 161,
+        "total_tokens": 619
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 23:18:52.389000"
+    },
+    {
+      "idx": 226288,
+      "predicted_tactic": "discovery",
+      "predicted_label": 5,
+      "prob": 0.27177610993385315,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/program files/common files/microsoft shared/clicktorun/officeclicktorun.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "OfficeClickToRun.exe was executed on workstation5.theshire.local without command line arguments, potentially used to query system state or leverage living-off-the-land binaries.",
+        "tactic": "discovery",
+        "evidence": [
+          "officeclicktorun.exe cmdline="
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and user session context",
+          "Check for subsequent suspicious process creation on the host",
+          "Verify the integrity and source of the officeclicktorun.exe binary"
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 277,
+        "completion_tokens": 106,
+        "total_tokens": 383
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-22 03:04:17.197000"
+    },
+    {
+      "idx": 328928,
+      "predicted_tactic": "discovery",
+      "predicted_label": 5,
+      "prob": 0.9744340181350708,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/program files/wireshark/dumpcap.exe cmdline= parent= [hashes=imphash:C5F30E6A06AB646153863B68366FE58A,md5:3A24606E6C4E42E9DFD60A437006FE3E,sha1:25F017FA9C2FC7CE2FD734F92BABEE16BF894817,sha256:3D897611F3EC1B10BC3CB77D7BE362B52CFB459DAD0FCA05C33866CF59661345] session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A potential network sniffing tool, dumpcap.exe, was executed on workstation5.theshire.local. This activity may be associated with reconnaissance or discovery behavior.",
+        "tactic": "discovery",
+        "evidence": [
+          "image=c:/program files/wireshark/dumpcap.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Verify the legitimacy of dumpcap.exe execution on the host.",
+          "Check network traffic for unauthorized sniffing activity.",
+          "Isolate the workstation if unauthorized packet capture is confirmed."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 438,
+        "completion_tokens": 117,
+        "total_tokens": 555
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-12-19 07:50:21.468000"
+    },
+    {
+      "idx": 55244,
+      "predicted_tactic": "lateral-movement",
+      "predicted_label": 6,
+      "prob": 0.4889886677265167,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/windowspowershell/v1.0/powershell.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "Suspicious PowerShell execution detected on workstation5.theshire.local, potentially indicating lateral movement activity.",
+        "tactic": "lateral-movement",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/system32/windowspowershell/v1.0/powershell.exe"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and full command-line arguments for PowerShell.",
+          "Isolate workstation5.theshire.local from the network if malicious activity is confirmed.",
+          "Review authentication logs around the time of the event for suspicious lateral movement indicators."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 280,
+        "completion_tokens": 158,
+        "total_tokens": 438
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-04 20:43:46.076000"
+    },
+    {
+      "idx": 242388,
+      "predicted_tactic": "lateral-movement",
+      "predicted_label": 6,
+      "prob": 0.4889886677265167,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/windowspowershell/v1.0/powershell.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A PowerShell execution event was detected on workstation5.theshire.local, which may indicate potential lateral movement or administrative activity.",
+        "tactic": "lateral-movement",
+        "evidence": [
+          "image=c:/windows/system32/windowspowershell/v1.0/powershell.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Review the full command line arguments for the PowerShell process.",
+          "Investigate the parent process and user session context.",
+          "Check network connections originating from the workstation for anomalous remote access."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 280,
+        "completion_tokens": 121,
+        "total_tokens": 401
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-22 08:23:00.675000"
+    },
+    {
+      "idx": 236060,
+      "predicted_tactic": "lateral-movement",
+      "predicted_label": 6,
+      "prob": 0.4889886677265167,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/windowspowershell/v1.0/powershell.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A PowerShell execution event was observed on workstation5.theshire.local, which may indicate unauthorized lateral movement activity utilizing built-in scripting tools.",
+        "tactic": "lateral-movement",
+        "evidence": [
+          "powershell.exe",
+          "workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "Investigate the parent process and execution context of the PowerShell command line.",
+          "Check for associated network connections originating from workstation5.theshire.local.",
+          "Review credential access logs around the timestamp of the event."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 280,
+        "completion_tokens": 110,
+        "total_tokens": 390
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-22 07:45:29.853000"
+    },
+    {
+      "idx": 185019,
+      "predicted_tactic": "benign",
+      "predicted_label": 7,
+      "prob": 0.9723329544067383,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/svchost.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A routine process execution event was logged for system process svchost.exe on workstation5.theshire.local. The event exhibits normal characteristics of Windows service hosting activity.",
+        "tactic": "benign",
+        "evidence": [
+          "image=c:/windows/system32/svchost.exe",
+          "workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "No action required",
+          "Continue standard monitoring"
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 269,
+        "completion_tokens": 92,
+        "total_tokens": 361
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-21 21:58:44.052000"
+    },
+    {
+      "idx": 131215,
+      "predicted_tactic": "benign",
+      "predicted_label": 7,
+      "prob": 0.9723329544067383,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/svchost.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A routine execution of the system service host process was observed on workstation5.theshire.local.",
+        "tactic": "benign",
+        "evidence": [
+          "image=c:/windows/system32/svchost.exe",
+          "host=workstation5.theshire.local"
+        ],
+        "recommended_actions": [
+          "No further action required.",
+          "Continue standard monitoring."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 269,
+        "completion_tokens": 81,
+        "total_tokens": 350
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-17 21:48:07.851000"
+    },
+    {
+      "idx": 165121,
+      "predicted_tactic": "benign",
+      "predicted_label": 7,
+      "prob": 0.9723329544067383,
+      "text": "[<TS>] host=workstation5.theshire.local image=c:/windows/system32/svchost.exe cmdline= parent= session=workstation5.theshire.local_<GUID>",
+      "brief": {
+        "summary": "A routine process execution of svchost.exe was observed on workstation5.theshire.local. The event has been classified as benign with high confidence.",
+        "tactic": "benign",
+        "evidence": [
+          "host=workstation5.theshire.local",
+          "image=c:/windows/system32/svchost.exe"
+        ],
+        "recommended_actions": [
+          "No action required as the activity is confirmed benign.",
+          "Continue standard monitoring procedures."
+        ]
+      },
+      "valid": true,
+      "attempts": 1,
+      "model_id": "google/gemini-3.5-flash-lite",
+      "tokens": {
+        "prompt_tokens": 269,
+        "completion_tokens": 99,
+        "total_tokens": 368
+      },
+      "error": null,
+      "host": "workstation5.theshire.local",
+      "ts": "2020-09-20 01:19:59.700000"
+    }
+  ]
+}

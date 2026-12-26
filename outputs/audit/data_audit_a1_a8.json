@@ -1,0 +1,529 @@
+{
+  "A1": {
+    "n_rows": 532712,
+    "image_empty_ratio": 0.4416814338704591,
+    "cmdline_empty_ratio": 0.9922378320743667,
+    "all_three_empty_ratio": 0.4416814338704591,
+    "top_event_codes_among_all_empty": [
+      {
+        "event_code": "10",
+        "count": 232320
+      },
+      {
+        "event_code": "4624",
+        "count": 1168
+      },
+      {
+        "event_code": "4672",
+        "count": 914
+      },
+      {
+        "event_code": "8",
+        "count": 454
+      },
+      {
+        "event_code": "3",
+        "count": 311
+      }
+    ],
+    "by_class": {
+      "benign": {
+        "n_rows": 99786,
+        "image_empty_ratio": 0.0,
+        "cmdline_empty_ratio": 0.9928747519692142,
+        "all_three_empty_ratio": 0.0
+      },
+      "credential-access": {
+        "n_rows": 38504,
+        "image_empty_ratio": 0.6515426968626636,
+        "cmdline_empty_ratio": 0.9940265946395179,
+        "all_three_empty_ratio": 0.6515426968626636
+      },
+      "defense-evasion": {
+        "n_rows": 157421,
+        "image_empty_ratio": 0.784577661176082,
+        "cmdline_empty_ratio": 0.9971668328876071,
+        "all_three_empty_ratio": 0.784577661176082
+      },
+      "discovery": {
+        "n_rows": 5246,
+        "image_empty_ratio": 0.7272207396111323,
+        "cmdline_empty_ratio": 0.9929470072436142,
+        "all_three_empty_ratio": 0.7272207396111323
+      },
+      "execution": {
+        "n_rows": 51022,
+        "image_empty_ratio": 0.4275606601074046,
+        "cmdline_empty_ratio": 0.992532632981851,
+        "all_three_empty_ratio": 0.4275606601074046
+      },
+      "lateral-movement": {
+        "n_rows": 48232,
+        "image_empty_ratio": 0.45770442859512356,
+        "cmdline_empty_ratio": 0.9943605904793498,
+        "all_three_empty_ratio": 0.45770442859512356
+      },
+      "persistence": {
+        "n_rows": 119727,
+        "image_empty_ratio": 0.2927994520868309,
+        "cmdline_empty_ratio": 0.9864274557952676,
+        "all_three_empty_ratio": 0.2927994520868309
+      },
+      "privilege-escalation": {
+        "n_rows": 12774,
+        "image_empty_ratio": 0.30773446062314075,
+        "cmdline_empty_ratio": 0.966103021762956,
+        "all_three_empty_ratio": 0.30773446062314075
+      }
+    },
+    "by_event_code_top5": [
+      {
+        "event_code": "10",
+        "n_rows": 232320,
+        "image_empty_ratio": 1.0,
+        "cmdline_empty_ratio": 1.0,
+        "all_three_empty_ratio": 1.0
+      },
+      {
+        "event_code": "12",
+        "n_rows": 145918,
+        "image_empty_ratio": 0.0,
+        "cmdline_empty_ratio": 1.0,
+        "all_three_empty_ratio": 0.0
+      },
+      {
+        "event_code": "7",
+        "n_rows": 73656,
+        "image_empty_ratio": 0.0,
+        "cmdline_empty_ratio": 1.0,
+        "all_three_empty_ratio": 0.0
+      },
+      {
+        "event_code": "13",
+        "n_rows": 63240,
+        "image_empty_ratio": 0.0,
+        "cmdline_empty_ratio": 1.0,
+        "all_three_empty_ratio": 0.0
+      },
+      {
+        "event_code": "11",
+        "n_rows": 6384,
+        "image_empty_ratio": 0.0,
+        "cmdline_empty_ratio": 1.0,
+        "all_three_empty_ratio": 0.0
+      }
+    ]
+  },
+  "A2": {
+    "available": true,
+    "n_rows": 532712,
+    "n_unique_mtext": 20713,
+    "multi_class_bucket_row_share": 0.902153508837796,
+    "top2_bucket_row_share": 0.634250777155386,
+    "conditional_entropy_bits": 1.4587960078663849,
+    "in_sample_oracle": {
+      "macro_f1": 0.44666674747757507,
+      "accuracy": 0.6151353827208698,
+      "per_class_f1": {
+        "benign": 0.7928683710449954,
+        "credential-access": 0.34239494969421974,
+        "defense-evasion": 0.7107411226654201,
+        "discovery": 0.10571428571428572,
+        "execution": 0.45389796285283585,
+        "lateral-movement": 0.4534985129363358,
+        "persistence": 0.38944847676887373,
+        "privilege-escalation": 0.32477029814363395
+      }
+    },
+    "cross_fold_lookup": {
+      "macro_f1": 0.19500423549021345,
+      "coverage": 0.9113442160116536
+    }
+  },
+  "A3": {
+    "available": true,
+    "technique_to_tactics": {
+      "T1112": [
+        "defense-evasion"
+      ],
+      "benign": [
+        "benign"
+      ],
+      "T1218.010": [
+        "defense-evasion",
+        "execution"
+      ],
+      "T1055.001": [
+        "privilege-escalation"
+      ],
+      "T1547.001": [
+        "persistence"
+      ],
+      "T1003.006": [
+        "credential-access"
+      ],
+      "T1021.002": [
+        "lateral-movement",
+        "privilege-escalation"
+      ],
+      "T1047": [
+        "execution",
+        "lateral-movement",
+        "persistence"
+      ],
+      "T1021.006": [
+        "execution",
+        "lateral-movement"
+      ],
+      "T1003.001": [
+        "credential-access",
+        "lateral-movement"
+      ],
+      "T1055.003": [
+        "privilege-escalation"
+      ],
+      "T1548.002": [
+        "defense-evasion",
+        "privilege-escalation"
+      ],
+      "T1059.005": [
+        "execution"
+      ],
+      "T1546.003": [
+        "persistence"
+      ],
+      "T1210": [
+        "lateral-movement"
+      ],
+      "T1021.003": [
+        "execution",
+        "lateral-movement"
+      ],
+      "T1218.004": [
+        "defense-evasion"
+      ],
+      "T1021": [
+        "execution",
+        "lateral-movement"
+      ],
+      "T1053.005": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "T1069.002": [
+        "discovery"
+      ],
+      "T1222.001": [
+        "defense-evasion"
+      ],
+      "T1069.001": [
+        "discovery"
+      ],
+      "T1087.001": [
+        "discovery"
+      ],
+      "T1087.002": [
+        "discovery"
+      ],
+      "T1550.002": [
+        "defense-evasion"
+      ],
+      "T1003.003": [
+        "credential-access"
+      ],
+      "T1574.001": [
+        "persistence"
+      ],
+      "T1003.004": [
+        "credential-access"
+      ],
+      "T1049": [
+        "discovery"
+      ],
+      "T1003.002": [
+        "credential-access"
+      ],
+      "T1218": [
+        "defense-evasion"
+      ],
+      "T1220": [
+        "defense-evasion"
+      ],
+      "T1037.001": [
+        "persistence"
+      ],
+      "T1056.002": [
+        "credential-access"
+      ],
+      "T1543.003": [
+        "defense-evasion",
+        "persistence"
+      ],
+      "T1055": [
+        "defense-evasion",
+        "execution",
+        "privilege-escalation"
+      ],
+      "T1518": [
+        "discovery"
+      ],
+      "T1562.004": [
+        "defense-evasion"
+      ],
+      "T1218.002": [
+        "defense-evasion"
+      ],
+      "T1218.003": [
+        "defense-evasion"
+      ],
+      "T1218.005": [
+        "defense-evasion",
+        "execution",
+        "lateral-movement"
+      ],
+      "T1218.001": [
+        "defense-evasion"
+      ],
+      "T1003": [
+        "credential-access"
+      ],
+      "T1197": [
+        "persistence"
+      ],
+      "T1055.002": [
+        "privilege-escalation"
+      ],
+      "T1059": [
+        "execution"
+      ],
+      "T1059.001": [
+        "defense-evasion",
+        "execution",
+        "lateral-movement"
+      ],
+      "T1012": [
+        "discovery"
+      ],
+      "T1505.003": [
+        "persistence"
+      ],
+      "T0000": [
+        "lateral-movement"
+      ],
+      "T1134.002": [
+        "privilege-escalation"
+      ],
+      "T1562.002": [
+        "defense-evasion"
+      ],
+      "T1548": [
+        "privilege-escalation"
+      ],
+      "T1021.001": [
+        "defense-evasion",
+        "lateral-movement"
+      ],
+      "T1082": [
+        "discovery"
+      ],
+      "T1547": [
+        "persistence"
+      ],
+      "T1218.011": [
+        "defense-evasion",
+        "execution"
+      ]
+    },
+    "n_techniques": 57,
+    "n_multi_tactic_techniques": 15,
+    "top_conflicting_techniques": [
+      {
+        "technique": "T1021.003",
+        "tactics": [
+          "execution",
+          "lateral-movement"
+        ],
+        "n_rows": 51807,
+        "row_share": 0.09725142290768746
+      },
+      {
+        "technique": "T1053.005",
+        "tactics": [
+          "execution",
+          "persistence",
+          "privilege-escalation"
+        ],
+        "n_rows": 36506,
+        "row_share": 0.06852858580245987
+      },
+      {
+        "technique": "T1047",
+        "tactics": [
+          "execution",
+          "lateral-movement",
+          "persistence"
+        ],
+        "n_rows": 15965,
+        "row_share": 0.029969289221943564
+      }
+    ],
+    "conflicting_row_share": 0.27052328462659,
+    "conflicting_rows_by_class": {
+      "execution": 0.3393356509912498,
+      "lateral-movement": 0.33161937673043695,
+      "persistence": 0.2348259327879204,
+      "credential-access": 0.036527399018811885,
+      "privilege-escalation": 0.029276044160404132,
+      "defense-evasion": 0.0284155963111768
+    }
+  },
+  "A4": {
+    "available": true,
+    "n_attack_recordings": 301,
+    "tactics_per_attack_recording": {
+      "mean": 1.4285714285714286,
+      "median": 1.0,
+      "max": 2.0,
+      "min": 1.0
+    },
+    "attack_recording_rows_mtext_in_top50_benign_share": 0.2600612361553655
+  },
+  "A5": {
+    "available": true,
+    "top1_host_share": 0.35742014446830556,
+    "top3_host_share": 0.7200832720118938,
+    "per_class_prior_stats": {
+      "benign": {
+        "min_host_prior": 0.0019047619047619048,
+        "max_host_prior": 1.0,
+        "max_min_ratio": 525.0
+      },
+      "persistence": {
+        "min_host_prior": 0.004789977892409728,
+        "max_host_prior": 0.9406575781876504,
+        "max_min_ratio": 196.3803590154833
+      }
+    },
+    "max_prior_ratio_between_hosts": {
+      "class": "benign",
+      "ratio": 525.0
+    },
+    "top_hosts": [
+      {
+        "host": "workstation5.theshire.local",
+        "n_rows": 190402
+      },
+      {
+        "host": "pedro01",
+        "n_rows": 114807
+      },
+      {
+        "host": "workstation6.theshire.local",
+        "n_rows": 78388
+      },
+      {
+        "host": "mordordc.theshire.local",
+        "n_rows": 34196
+      },
+      {
+        "host": "pedro-computer",
+        "n_rows": 34133
+      }
+    ]
+  },
+  "A6": {
+    "blind_dsl_ratio": 0.4416814338704591,
+    "by_class": {
+      "benign": 0.0,
+      "credential-access": 0.6515426968626636,
+      "defense-evasion": 0.784577661176082,
+      "discovery": 0.7272207396111323,
+      "execution": 0.4275606601074046,
+      "lateral-movement": 0.45770442859512356,
+      "persistence": 0.2927994520868309,
+      "privilege-escalation": 0.30773446062314075
+    }
+  },
+  "A7": {
+    "available": true,
+    "folds": [
+      0,
+      1,
+      2
+    ],
+    "n_folds": 3,
+    "per_fold": {
+      "0": {
+        "n_rows": 194606,
+        "n_hosts": 12,
+        "class_support": {
+          "persistence": 102257,
+          "benign": 33890,
+          "lateral-movement": 27807,
+          "credential-access": 11601,
+          "execution": 8867,
+          "privilege-escalation": 3904,
+          "defense-evasion": 3868,
+          "discovery": 2412
+        },
+        "max_min_prior_ratio": 42.39510779436153
+      },
+      "1": {
+        "n_rows": 188464,
+        "n_hosts": 12,
+        "class_support": {
+          "defense-evasion": 103772,
+          "benign": 37453,
+          "credential-access": 20214,
+          "lateral-movement": 9737,
+          "persistence": 6296,
+          "execution": 6227,
+          "privilege-escalation": 4207,
+          "discovery": 558
+        },
+        "max_min_prior_ratio": 185.97132616487454
+      },
+      "2": {
+        "n_rows": 149642,
+        "n_hosts": 12,
+        "class_support": {
+          "defense-evasion": 49781,
+          "execution": 35928,
+          "benign": 28443,
+          "persistence": 11174,
+          "lateral-movement": 10688,
+          "credential-access": 6689,
+          "privilege-escalation": 4663,
+          "discovery": 2276
+        },
+        "max_min_prior_ratio": 21.872144112478033
+      }
+    }
+  },
+  "A8": {
+    "available": true,
+    "residual_lab_marker_ratio": 0.007407379597230774,
+    "by_class": {
+      "benign": 0.0,
+      "credential-access": 0.0,
+      "defense-evasion": 0.024964903030726522,
+      "discovery": 0.0,
+      "execution": 0.0001959938849907883,
+      "lateral-movement": 0.0,
+      "persistence": 5.0114009371319755e-05,
+      "privilege-escalation": 0.0
+    },
+    "top_matched_substrings": [
+      {
+        "substring": "pedro",
+        "count": 3963
+      },
+      {
+        "substring": "workstation6",
+        "count": 16
+      }
+    ]
+  },
+  "markdown_table": "# T26 Data Audit (A1-A8)\n\n## A1 — empty fields\n- image empty: 0.4416814338704591 | cmdline empty: 0.9922378320743667 | all three empty: 0.4416814338704591\n## A2 — masked-text collisions\n- unique mtext: 20,713 | multi-class bucket rows: 0.9022 | top-2 bucket rows: 0.6343\n- H(Y|mtext): 1.4588 bits | oracle macro-F1: 0.4467 | lookup macro-F1: 0.1950 (cov 0.9113)\n## A3 — ontology\n- techniques: 57 | multi-tactic: 15 | conflicting rows: 0.2705\n## A5 — host concentration\n- top1 host share: 0.3574 | top3 host share: 0.7201 | max prior ratio: 525.0000\n## A8 — residual lab markers\n- residual lab-marker ratio: 0.007407\n"
+}

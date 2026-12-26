@@ -1,0 +1,17 @@
+# Data normalisation pipeline configuration (R09 / T06)
+dataset_name: "mordor_tactics"
+source_format: "ndjson"
+schema_version: "events_v1"
+input_source: "${oc.env:DATA_INPUT_SOURCE,\"kaggle:mainz24/soc-telemetry-raw\"}"
+output_dataset: "${oc.env:DATA_OUTPUT_DATASET,\"\"}"
+output_path: "${oc.env:DATA_OUTPUT_PATH,\"\"}"
+peak_memory_limit_mb: 500.0
+validate: true
+chunk_size: 50000
+filter_unlabeled: false
+num_classes: 14
+raw_path: "${oc.env:DATA_RAW_PATH,\"\"}"
+processed_path: "${oc.env:DATA_PROCESSED_PATH,\"\"}"
+split_strategy: "stratified_group_kfold"
+n_splits: 3
+random_state: 42

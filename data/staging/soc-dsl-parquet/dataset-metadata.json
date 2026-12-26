@@ -1,0 +1,10 @@
+{
+  "title": "SOC DSL Parquet Normalized Telemetry",
+  "id": "mainz24/soc-dsl-parquet",
+  "isPrivate": true,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ]
+}

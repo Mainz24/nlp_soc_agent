@@ -1,0 +1,54 @@
+% paper/figures/fig_audit_blind_dsl.tex — Доля «слепых» событий (A1/A6) по тактикам MITRE ATT&CK
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=0.96\columnwidth,
+    height=5.2cm,
+    bar width=8pt,
+    xmin=0, xmax=96,
+    xlabel={Доля событий с пустым \texttt{image}/\texttt{cmdline}, \%},
+    symbolic y coords={
+        benign,
+        persistence,
+        priv-esc,
+        execution,
+        lateral-mov,
+        cred-access,
+        discovery,
+        defense-evasion
+    },
+    ytick=data,
+    yticklabel style={font=\scriptsize},
+    xlabel style={font=\scriptsize},
+    xticklabel style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny, /pgf/number format/fixed, /pgf/number format/precision=1},
+    grid=major,
+    xmajorgrids=true,
+    ymajorgrids=false,
+    grid style={dashed, gray!35},
+    axis lines*=left,
+    enlarge y limits=0.12
+]
+\addplot[fill=blue!45!black, draw=none, opacity=0.85] coordinates {
+    (0.0,benign)
+    (29.3,persistence)
+    (30.8,priv-esc)
+    (42.8,execution)
+    (45.8,lateral-mov)
+    (65.2,cred-access)
+    (72.7,discovery)
+    (78.5,defense-evasion)
+};
+\draw[red!70!black, dashed, thick] ({axis cs:44.17,benign}|-{rel axis cs:0,0}) -- ({axis cs:44.17,benign}|-{rel axis cs:0,1});
+\node[red!70!black, font=\tiny, anchor=south west] at (axis cs:44.8,benign) {общая: 44.2\%};
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{Доля «слепых» событий (одновременно пустые \texttt{image}, \texttt{cmdline} и \texttt{parent\_image}; аудит A1/A6, $N=532\,712$). Почти все такие строки приходятся на Sysmon EID~10 ($232\,320$ строк, 100\% пустых). Для \texttt{benign} доля равна 0.0\%, что создаёт структурную корреляцию между пустотой схемы и атакой.}
+\label{fig:audit_blind_dsl}
+\end{figure}

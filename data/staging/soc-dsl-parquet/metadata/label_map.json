@@ -1,0 +1,35 @@
+{
+  "label2id": {
+    "execution": 0,
+    "persistence": 1,
+    "privilege-escalation": 2,
+    "defense-evasion": 3,
+    "credential-access": 4,
+    "discovery": 5,
+    "lateral-movement": 6,
+    "benign": 7
+  },
+  "id2label": {
+    "0": "execution",
+    "1": "persistence",
+    "2": "privilege-escalation",
+    "3": "defense-evasion",
+    "4": "credential-access",
+    "5": "discovery",
+    "6": "lateral-movement",
+    "7": "benign"
+  },
+  "num_labels": 8,
+  "n_splits": 5,
+  "group_by": "host",
+  "class_group_counts": {
+    "benign": 27,
+    "credential-access": 13,
+    "defense-evasion": 20,
+    "discovery": 8,
+    "execution": 8,
+    "lateral-movement": 14,
+    "persistence": 14,
+    "privilege-escalation": 17
+  }
+}

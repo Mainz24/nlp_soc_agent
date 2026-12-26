@@ -1,0 +1,7 @@
+architecture: "minilm"
+pretrained_name: "sentence-transformers/all-MiniLM-L6-v2"
+num_classes: 14
+max_seq_length: 256
+dropout: 0.1
+classifier_pooling: "mean"
+hf_repo_id: "${oc.env:HF_REPO_ID,Mainz24/minilm-soc-tactic}"
